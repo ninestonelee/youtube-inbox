@@ -1,0 +1,303 @@
+[0.1s] So I want to talk about a new paper from
+[1.9s] a team at Google and pecking university
+[4.6s] and it is called paper banana. I know
+[7.0s] the name sounds very similar to nano
+[8.7s] banana but what it really does is it
+[10.8s] generates publication quality diagrams
+[13.1s] from plain text descriptions. Now you
+[15.7s] probably must be thinking nanoanana pro
+[18.1s] already does that right? It generates
+[20.1s] infographics diagrams and all kind of
+[22.4s] visuals and I agree I exactly had the
+[25.0s] same question. But here's the thing.
+[26.9s] Nanomalana Pro is one model doing
+[29.6s] everything in one shot. You give it a
+[32.2s] prompt, you get an image. If something
+[34.1s] goes wrong, a label is off, or a
+[36.6s] connection is missing, you have to
+[38.2s] regenerate the whole thing and hope for
+[40.4s] the best. Paper Banana takes a
+[42.7s] completely different approach. It uses
+[45.0s] five AI agents working together. One
+[47.8s] retrieves reference examples, one plans
+[50.2s] the entire layout, one applies design
+[53.0s] guidelines, one generates the image, and
+[55.8s] then the last one actually critiques the
+[58.4s] results and sends it back for revision.
+[60.7s] It's a generate, critique, refine loop.
+[63.8s] And here is what's interesting. Paper
+[66.0s] Banana actually uses Nano Banana Pro
+[68.3s] internally as the image generator. same
+[71.2s] model, but instead of just prompting it
+[73.3s] directly, it wraps it with four other
+[76.2s] agents to add planning, style
+[78.3s] enforcement, and quality control. And
+[80.9s] the results are very impressive. Let me
+[83.4s] show you one of those. All right, so now
+[85.0s] I'm in anti-gravity and let me show you
+[87.0s] the results that I generated. Right? So,
+[88.6s] let me just close this and zoom this.
+[91.0s] And you can see that this is the output
+[93.4s] that I was able to generate. And this is
+[96.0s] all from a simple text description. Look
+[99.2s] at the subtleties here, right? Look at
+[100.8s] the color coding. The encoder layers are
+[103.4s] all in one palette. The decoder layers
+[105.8s] are in another palette. The sparks
+[107.8s] routing mechanism has its own color. The
+[110.2s] arrows showing data flow are really,
+[112.5s] really clean and directional, right? And
+[114.1s] and then the pre-LN annotations are just
+[116.2s] in the right places. Even the residual
+[118.4s] connections are shown with dash lines.
+[121.0s] Now, this isn't a pretty picture, right?
+[123.4s] It is actually explaining the
+[125.8s] architecture in really really detail. It
+[129.0s] knows what connects to what. Now a very
+[131.4s] important disclaimer here. I did not use
+[133.8s] the official code from the Google and
+[136.1s] the university collaboration to generate
+[137.9s] this. They have not released the
+[139.6s] official paper banana code yet. What I
+[141.8s] use is an unofficial communitybuilt
+[144.0s] open-source implementation. It's it's on
+[145.8s] GitHub. I will link it in the
+[147.4s] description as always. All right. So
+[149.2s] right now I've opened the community-
+[151.3s] based GitHub repository which is on
+[153.6s] paper banana. They were also very
+[155.9s] clearly called that this is an
+[157.2s] unofficial open source implementation of
+[159.5s] this particular paper. So make sure that
+[162.3s] whenever you're using this you are aware
+[164.4s] of that. Um I think the official code is
+[166.9s] going to be released in the next couple
+[168.3s] of weeks. So uh please let me know in
+[170.2s] the comment section if you guys are
+[171.8s] interested in me making a video on the
+[173.6s] official code once it launches. So what
+[175.8s] we are going to do is we can just go
+[177.4s] ahead and clone this directly from
+[179.7s] GitHub and then once once you have
+[181.9s] cloned it then you will set up your API
+[183.6s] key. So I already did that. So here you
+[185.8s] can see that I've cloned this
+[187.4s] anti-gravity. So I have all of these
+[189.7s] same files in my local repository over
+[191.9s] here. Now let me go into a little bit
+[194.2s] more detail here. So the cool thing for
+[196.2s] you to know here is these are the
+[198.4s] different agents that are working
+[200.0s] together. So you can see that there's a
+[201.9s] visualizer, there's a stylist, there's a
+[203.8s] retriever, planner, critic, and the base
+[205.5s] agent. Uh you can go ahead and look into
+[207.6s] each one of these and just try and
+[209.0s] understand how it works, right? And the
+[211.6s] key thing again here is under the hood,
+[213.8s] it is going to be using the Gemini 3
+[216.0s] Banana Pro model. Um but again, it's
+[219.0s] these five agents or six agents here.
+[221.5s] The base agent is the base agent. So
+[223.0s] basically, five agents here working
+[224.6s] together in order to give you that kind
+[226.6s] of an output. Now what we're going to do
+[228.6s] is we're going to run uh a couple of
+[230.2s] commands. So they've already given this
+[232.1s] transformer method in detail. What I'm
+[234.9s] going to do here is I'm just going to
+[236.1s] ask it to create a diagram using paper
+[239.1s] banana with the transformer model sample
+[241.3s] input and the sample input is right
+[242.8s] here. Right? So this is the first thing
+[244.2s] that I want to show where for you to
+[246.6s] understand this you can go ahead and use
+[248.6s] the sample one. Once it generates this
+[251.0s] then we will go ahead and create a brand
+[253.0s] new one where we will give a completely
+[255.0s] detailed prompt in text and we will see
+[257.0s] how the output is generated. Right? So
+[258.9s] right now anti-gravity is working and
+[260.8s] this is where I love the fact that
+[262.8s] anti-gravity can also debug and all of
+[264.6s] those interesting things. I'm just going
+[266.1s] to let it run and I will show you the
+[268.3s] output what it has generated. Okay. So
+[270.6s] we'll give it a few seconds and we will
+[272.3s] come back after it has generated the
+[274.1s] output. All right. Looks like it has
+[276.0s] completed the job. You can see here that
+[277.8s] the diagram has been successfully
+[279.5s] generated and this is the process flow
+[281.9s] that it has followed. So let me just
+[284.2s] zoom into this a little bit. So this is
+[286.4s] the system retrieved three relevant
+[287.9s] references then it executed like a
+[290.6s] detailed planning exercise um and then
+[292.6s] it also refined through three iterations
+[294.9s] of generation. So let me show you how
+[297.4s] that looks like. So here you have an
+[300.3s] output folder and you can see before
+[302.4s] showing this video I I wanted to make
+[303.9s] sure that I run it once. You can see
+[305.4s] that different runs over here. But this
+[306.7s] is the latest one. And you can see that
+[308.6s] as mentioned like they have run through
+[310.1s] three different iterations. This was
+[311.4s] iteration one, iteration two and
+[313.2s] iteration three. And this is where for
+[315.0s] each iteration they actually generated
+[317.0s] these different diagram. So this is the
+[318.8s] first one. This is the second one and
+[321.8s] this is the third one. And this is the
+[324.0s] final output that it has created. So
+[326.3s] this is really in detail and it
+[328.5s] selforrects right. So based on how the
+[330.5s] improvements are happening. But then
+[332.2s] that's the idea, right? So you can see
+[334.1s] that how that whole loop works together
+[336.9s] and which I believe is actually required
+[340.0s] if we have to create these kind of
+[342.3s] diagrams right which is not easy to
+[345.2s] generate just out of the box from any
+[347.7s] sophisticated image generation model.
+[349.5s] This is really good. All right. So now
+[351.3s] that we have seen this I want to give it
+[353.2s] another test where I want to ask it to
+[355.1s] create something totally different. So
+[357.1s] let me give this particular prompt to
+[359.1s] it. Right. So create a text file called
+[360.9s] ADK generate ADK agent.ext with this
+[364.0s] content. Our agent system is built on
+[366.1s] Google's ADK kit and consists of a root
+[368.1s] orchestrator agent that manages three
+[370.2s] specific sub aents. The first is a
+[372.6s] research agent that uses Google search
+[374.6s] and web browsing agent stuff like that.
+[376.4s] So basically what I'm asking is to
+[378.2s] really create a sophisticated diagram
+[381.0s] for Google agent development kit. Now I
+[384.4s] feel that I understand the agent
+[386.5s] development kit framework very well. So
+[388.1s] I will be able to give a real review of
+[390.4s] what it has generated and of course most
+[392.5s] of you also definitely understand EDK.
+[394.6s] So let's look at it together on what is
+[396.6s] able what it is able to come back with.
+[398.8s] So as always like if there are some
+[401.0s] errors etc anti-gravity does such a good
+[403.8s] job in creating this. Now the idea here
+[405.9s] is that we had given this particular
+[407.7s] example. So we needed this transformer
+[410.5s] method.ext right? I'm following that
+[412.2s] league where I am saying that okay I'm
+[414.3s] going to give that I'm asking it to
+[415.8s] create text as an input and hopefully it
+[418.3s] should be able to generate an output
+[420.0s] based on that. So again we'll give it a
+[421.8s] second and we'll come back and I will
+[423.7s] show you what it is able to generate. So
+[425.5s] looks like it has completed the job. So
+[427.0s] let's look at the last run. So this is
+[430.7s] what it has been able to create. Right?
+[432.6s] So this is the first iteration. This is
+[435.0s] the second iteration and this is the
+[436.6s] third iteration. And this is where you
+[438.4s] have the final output. So let's try and
+[440.6s] understand this right. So user assets a
+[442.2s] query there is an orchestrator agent
+[444.6s] depending on whether this is an A2A
+[446.5s] agent and stuff like that right so then
+[448.9s] the there's a research agent then
+[450.4s] there's a data analysis agent which is
+[452.3s] also leveraging bitquery and then there
+[454.2s] is a report generator agent and there's
+[456.6s] also like a persistent memory store and
+[458.4s] fire store um and you can also get the
+[461.0s] output in a structured business report.
+[462.7s] So this is really interesting because it
+[464.6s] is able to now create an end toend
+[467.3s] diagram of what an agent could look like
+[470.4s] in terms of how if you were to build
+[472.2s] something like this which is a multi-
+[473.5s] aent architecture using Google agent
+[475.8s] development kit this is precisely how
+[478.2s] you know it it should work and some of
+[479.8s] the subtleties here right shared session
+[482.3s] state and how the arrow flows it also
+[485.8s] understands the different tools that it
+[487.8s] has got access to it also has mentioned
+[490.0s] that this will get like realtime
+[491.5s] information directly. It also talked
+[493.8s] about pandas which is fantastic because
+[496.6s] you can use it to structure the data
+[498.4s] better and stuff like that and it is
+[500.6s] talking about which particular model
+[501.9s] will be generating the report as such.
+[504.1s] Right? So this is really cool right? So
+[505.7s] I gave it a completely new task outside
+[508.1s] of what is available in the example and
+[511.4s] it was able to generate this and I can
+[513.9s] if I were writing a white paper like
+[515.4s] this could be part of that white paper
+[517.0s] and it would look like someone has
+[518.5s] actually like spend a lot of hours to
+[519.8s] create this which is what paper bananas
+[521.9s] objective is right so if you can give a
+[523.5s] detailed prompt we can get a really
+[525.7s] publication ready output something like
+[527.9s] this now let's talk about the actual
+[530.6s] numbers from the paper because what I
+[532.7s] showed you is the unofficial version the
+[534.5s] paper tested this properly on their full
+[536.6s] benchmark. They evaluated on four
+[538.9s] dimensions, faithfulness, conciseness,
+[541.9s] readability, and aesthetics. Vanilla
+[544.6s] Nano Banana Pro just prompting
+[546.0s] indirectly scored 43.2 overall. Paper
+[549.8s] Banana scored 60.2, beating almost every
+[553.0s] single baseline. And here's what really
+[555.3s] surprised me on conciseness,
+[557.3s] readability, and aesthetics. Paper
+[559.7s] Banana is actually beating human drawn
+[561.6s] diagrams. The only area where humans
+[564.2s] still win is faithfulness, which makes
+[566.7s] sense because we exactly know what we
+[568.7s] mean to draw, right? But then this is a
+[570.8s] pretty significant result. So why should
+[573.3s] you care about this? Number one, this is
+[576.1s] agentic AI at its best. Five specialized
+[579.2s] agents collaborating on a creative task
+[581.6s] with self-critique and iteration. This
+[584.0s] is the pattern that's going to define
+[585.6s] how we build AI systems in 2026 and
+[588.6s] beyond. Number two, this is not just for
+[590.7s] researchers. So if you create
+[591.8s] architecture diagrams, system design
+[594.1s] dogs, pipeline flowcharts, pitch text
+[596.6s] visuals, this changes your workflows.
+[598.9s] Solution architects, product managers,
+[601.0s] startup founders, developers, anyone who
+[603.6s] has ever struggled to turn a complex
+[606.0s] idea into a clean visual should be able
+[608.8s] to use this. And number three, the
+[610.9s] official code hasn't dropped yet. The
+[612.6s] paper said code is coming soon. That was
+[614.9s] January 30th. So it could drop many time
+[617.4s] soon. And when it does, that's going to
+[619.4s] be a whole another video. So please do
+[621.2s] let me know in the comment section what
+[623.0s] diagram would you want paper banana to
+[625.2s] generate. Drop your use cases below and
+[627.5s] I will test the top request when the
+[629.6s] official code launches and I'll put all
+[631.7s] the links in description the paper the
+[633.9s] unofficial repo and you should be good
+[636.0s] to go there. And of course if you're new
+[637.4s] here please hit that subscribe button.
+[639.3s] If you're interested in getting more
+[640.7s] enterprise AI tutorials like this and if
+[643.0s] you've liked the video please hit that
+[644.6s] like button as well. Thank you once
+[646.2s] again for your time. Thank you for
+[647.8s] watching and I will see you in the next

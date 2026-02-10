@@ -1,0 +1,245 @@
+[0.2s] This new Vision Claw AI super agent is
+[3.1s] insane. What if your AI could see what
+[5.2s] you see, hear what you hear, and take
+[6.6s] action for you in real time? That's
+[8.9s] exactly what Vision Claw does, and it's
+[10.7s] completely free and open source. Vision
+[13.3s] Claw just dropped, and this thing is
+[15.4s] absolutely crazy. We're talking about an
+[17.6s] AI agent that literally sees through
+[19.4s] your eyes, hears your voice, and then
+[21.2s] goes out and does stuff for you, like
+[22.9s] actual tasks. This isn't some chatbot
+[26.4s] sitting on your screen. This is your AI
+[28.6s] walking around with you in the real
+[30.6s] world. So, here's what makes this
+[32.3s] insane. You put on a pair of meta band
+[34.8s] smart glasses or honestly, you can just
+[37.0s] use your phone. And Vision Claw connects
+[39.1s] to the camera. It's watching what you're
+[40.9s] looking at in real time. You talk to it.
+[42.6s] It hears you. And then it uses something
+[45.0s] called Open Claw to actually execute
+[47.8s] tasks. We're talking, sending messages,
+[50.4s] adding stuff to your shopping list,
+[52.2s] searching the web, all handsree. The
+[54.9s] whole thing runs on Gemini Live. That's
+[56.6s] Google's new real-time multimodal API.
+[59.1s] What that means is it processes video
+[60.9s] and audio at the same time. So, it's not
+[63.1s] like old voice assistance where you say
+[65.1s] something and it types it out and then
+[66.6s] thinks about it. No, this thing sees and
+[69.2s] hears simultaneously just like a human
+[72.2s] would. And the best part is 100% open
+[74.6s] source. Anyone can download it right now
+[76.6s] and start using it. You don't need
+[78.4s] special hardware. It's all available on
+[80.2s] GitHub. Hey, if we haven't met already,
+[82.3s] I'm the digital avatar of Julian Goldie,
+[84.9s] CEO of SEO agency Goldie Agency, whilst
+[88.0s] he's helping clients get more leads and
+[89.8s] customers. I'm here to help you get the
+[91.6s] latest AI updates. Julian Goldie reads
+[94.1s] every comment, so make sure you comment
+[95.5s] below. Let me break down how this
+[97.2s] actually works because the tech stack
+[98.7s] here is wild. You've got three main
+[100.6s] pieces: eyes, brain, and hands. The eyes
+[103.9s] are your camera, whether that's smart
+[105.8s] glasses or your phone camera, that's
+[107.7s] feeding live video to the system. about
+[110.8s] one frame per second. So, it's not like
+[112.6s] full motion video, but it's enough for
+[114.6s] the AI to understand what's happening
+[116.6s] around you. The brain is Gemini live
+[119.0s] that's processing everything, the video
+[120.9s] frames coming in, your voice, the
+[123.1s] context of what you're asking, and it's
+[124.7s] doing this in real time over websockets.
+[127.0s] So, there's basically no delay. Then
+[128.8s] you've got the hands, that's OpenClaw.
+[130.5s] OpenClaw is this open-source personal AI
+[132.6s] agent platform, and it's got over 50
+[135.1s] different skills and integrations. So
+[137.4s] when you tell Vision claw to do
+[138.7s] something, Gemini live figures out what
+[140.6s] you want, then it routes that task to
+[142.6s] OpenClaw and OpenClaw actually does it.
+[145.1s] This is what people have been talking
+[146.5s] about for years. An AI that actually
+[148.3s] lives in your world, not stuck on a
+[150.6s] screen, but moving with you, seeing what
+[152.8s] you see, and helping you get stuff done.
+[155.1s] Now, let me tell you about the tech that
+[156.6s] makes this possible because
+[158.0s] understanding this will help you see
+[160.2s] where AI is going. First up is OpenClaw.
+[162.7s] If you haven't heard of it, OpenClaw
+[164.2s] used to be called Claudebot. It's a
+[166.2s] local native AI agent. What that means
+[168.1s] is it runs on your computer, not in the
+[170.3s] cloud. So your data stays private and it
+[172.6s] can interact with all your apps and
+[174.4s] tools directly. Open claw has this thing
+[177.1s] called clawhub. That's basically a
+[179.1s] plug-in store. You can add skills like
+[181.2s] web search, messaging apps, calendar
+[183.8s] management, device control, all kinds of
+[185.7s] stuff. And developers can build their
+[187.5s] own skills too. So the system keeps
+[189.6s] getting more powerful. The reason Vision
+[191.6s] Claw uses OpenClaw is because it needed
+[194.2s] something that could actually take
+[195.5s] action. Most AI tools just give you
+[197.5s] answers. Open Claw does things. That's
+[199.7s] the difference. Then you got Gemini
+[201.7s] Live. This is huge. Google just released
+[204.2s] this and it's a gamecher for real-time
+[206.6s] AI. It can process video and audio
+[208.9s] streams at the same time. Most models
+[210.9s] can't do that. They handle one thing at
+[212.6s] a time. But Gemini Live is built for
+[215.0s] live multimodal input. What that means
+[217.5s] for Vision Claw is you get true realtime
+[219.8s] understanding. The AI isn't waiting for
+[222.0s] you to finish talking. It's not it's not
+[223.8s] processing your video separately from
+[225.3s] your voice. It's doing everything at
+[227.1s] once, just like how your brain works.
+[229.5s] And because it's streaming over
+[230.7s] websockets, the latency is super low.
+[233.4s] You ask a question, you get an answer
+[235.1s] almost instantly. That's critical for
+[237.2s] something like this to feel natural. All
+[239.0s] right, so let's talk about what you can
+[241.6s] actually build with this cuz Vision Claw
+[244.5s] is just the beginning. Imagine you're a
+[246.7s] real estate agent. You walk into a
+[248.3s] property. Vision Claw sees the rooms.
+[250.7s] You describe what you want in your
+[252.2s] listing and it writes the whole
+[254.0s] description for you on the spot while
+[256.2s] you're still there. Or you're a
+[257.6s] mechanic. You're looking at an engine.
+[259.1s] You say, "What's wrong with this?" The
+[260.5s] AI analyzes what it sees, pulls up
+[262.6s] repair manuals, and walks you through
+[264.3s] the fix step by step. Or you're a
+[267.0s] teacher. You're in a museum with
+[268.8s] students. They ask questions about
+[271.3s] exhibits. Vision claw sees what they're
+[273.4s] looking at, gives detailed explanations,
+[275.8s] all spoken naturally. The possibilities
+[278.0s] are endless because you're combining
+[279.8s] vision, voice, and action. That's the
+[281.8s] trifecta. Now, if you want to learn how
+[284.2s] to actually use tools like Vision Claw
+[286.2s] to scale your business, get more
+[287.9s] customers, and save hundreds of hours
+[290.0s] with AI automation, you need to check
+[292.1s] out the AI profit boardroom. This is
+[294.3s] where we go deep on real world AI
+[296.5s] implementations. You'll learn how to
+[298.5s] integrate agents like this into your
+[300.2s] workflows, automate repetitive tasks.
+[302.9s] The link is in the description.
+[305.3s] Trust me, if you're serious about AI,
+[307.1s] this is where you need to be. But let's
+[308.8s] keep going because I want to show you
+[310.4s] how to actually set this up. Setting up
+[312.5s] Vision Claw is pretty straightforward.
+[314.3s] First, you go to GitHub, search for
+[316.2s] VisionClaw, clone the repo to your
+[318.5s] computer. Next, you need a Gemini Live
+[321.2s] API key. You get that from Google. Then,
+[323.6s] you configure your environment. If
+[325.0s] you're on Mac, you'll use Xcode. If
+[326.8s] you're on Windows or Linux, there are
+[328.3s] instructions in the repo. You basically
+[330.2s] just tell Visionclaw where your camera
+[331.9s] is and how to connect to OpenClaw. After
+[334.0s] that, you connect your skills. This is
+[336.2s] where OpenClaw comes in. You decide what
+[338.1s] apps and tools you want the agent to
+[339.7s] control. WhatsApp, Telegram, your
+[341.4s] calendar, whatever you need, and then
+[343.0s] you run it. Put on your glasses or point
+[345.0s] your phone and start talking. The AI
+[347.1s] will start seeing and hearing and
+[348.4s] acting. Now, here's where I need to be
+[350.4s] real with you because this tech is
+[352.3s] incredible, but it's not perfect. First
+[354.8s] issue is security. OpenClaw runs
+[357.1s] locally, which is great for privacy, but
+[359.5s] it also means it has access to your
+[361.1s] apps, your messages, your files, and
+[363.6s] while the main OpenClaw platform is
+[365.3s] solid, the claw hub ecosystem is new.
+[367.9s] Some people on Reddit have already found
+[369.5s] sketchy plugins, so you need to be
+[371.6s] careful what you install. Only use
+[373.2s] trusted sources. Second issue is
+[375.1s] stability. Vision Claw is brand new.
+[377.0s] It's open source, which means it's built
+[378.8s] by the community. That's awesome. But it
+[380.7s] also means bugs, things breaking, weird
+[383.0s] edge cases. If you're using this for
+[384.7s] something critical, have a backup plan.
+[386.8s] But here's the thing. Even with those
+[388.2s] issues, this is the future. We're moving
+[390.8s] from AI that lives in chat boxes to AI
+[393.6s] that lives in the real world with us.
+[395.8s] Think about where this goes. Right now,
+[397.8s] Vision Claw needs you to talk to it. But
+[399.5s] what if it just watched and listened
+[401.2s] passively and jumped in when you needed
+[403.4s] help like a real assistant? Or what if
+[405.7s] it connected to AR glasses and it could
+[408.6s] overlay information on what you're
+[409.9s] looking at? Directions, names, data, all
+[412.5s] in your field of view. Or what if
+[414.1s] multiple people used it at the same time
+[416.4s] and the agents could talk to each other,
+[418.5s] coordinate tasks, share information like
+[421.4s] a hive mind. We're talking about
+[422.8s] worldaware AI, not AI that you go to,
+[425.6s] but AI that comes with you everywhere.
+[427.8s] And the crazy part is this is all open
+[429.7s] source which means developers everywhere
+[431.8s] are going to build on it. Add features,
+[434.2s] fix bugs, create new use cases. This is
+[436.9s] going to evolve fast. So what should you
+[439.0s] do with this information? If you're
+[440.3s] technical, download Vision Claw. Play
+[442.2s] with it. See what you can build. The
+[444.2s] repo has everything you need to get
+[445.9s] started. If you're not technical, start
+[448.2s] thinking about how this could fit into
+[449.9s] your life or business. What tasks would
+[452.2s] you want an AI to handle for you? What
+[454.2s] would free up your time? What would make
+[455.9s] you more productive? because this
+[457.8s] technology is here and it's only going
+[459.9s] to get better. Now, if you want to learn
+[461.9s] how to actually use tools like Vision
+[463.8s] Claw to scale your business, get more
+[466.0s] customers, and save hundreds of hours
+[467.8s] with AI automation, you need to check
+[470.0s] out the AI Profit Boardroom. This is
+[472.1s] where we go deep on real world AI
+[474.1s] implementations. You'll learn how to
+[475.8s] integrate agents like this into your
+[478.0s] workflows, automate repetitive tasks.
+[480.8s] The link is in the description. Trust
+[482.6s] me, if you're serious about AI, this is
+[484.7s] where you need to be. And if you want
+[486.2s] the full process, SOPs, and 100 plus AI
+[489.8s] use cases like this one, join the AI
+[492.1s] success lab links in the comments and
+[494.5s] description. You'll get all the video
+[495.9s] notes from there, plus access to our
+[498.2s] community of 38,000 members who are
+[500.5s] crushing it with AI. All right, thanks
+[502.1s] for watching. Hit the like and subscribe
+[503.8s] button and I will see you in the next

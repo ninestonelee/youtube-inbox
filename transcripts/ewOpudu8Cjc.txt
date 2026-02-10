@@ -1,0 +1,269 @@
+[0.0s] And in this video, we're going to create
+[1.4s] a trading bot using OpenClaw. Now, this
+[4.1s] bot is going to be built on Salana. And
+[6.1s] here's why. Because I just don't have
+[7.8s] the time to manage my portfolio, I'm
+[9.6s] going to have my AI assistant do it for
+[11.8s] me. And the great thing about this is
+[14.1s] you don't have to be a developer to do
+[15.8s] so. So, if you're new to OpenClaw, think
+[17.9s] of it as your own personal AI assistant
+[20.5s] that lives on your computer and can talk
+[22.5s] directly to you through a messaging app.
+[24.6s] Instead of just chatting with an AI like
+[26.4s] chat GPT or CLG, OpenClaw can actually
+[29.2s] do things for you. It's like having a
+[31.5s] helper that can control your computer.
+[33.4s] It can read and write to files, browse
+[35.4s] the web, and talk to you through your
+[37.1s] favorite messaging apps. But because of
+[39.0s] this, it is a security concern and you
+[41.3s] want to make sure you do install it
+[43.6s] safely. If you don't already have
+[45.4s] OpenClaw set up, check out my
+[46.7s] installation video linked below where we
+[48.8s] securely install OpenClaw by running a
+[51.0s] GCP instance and install it on the
+[53.4s] virtual machine that we set up. This
+[55.4s] way, it doesn't have access to all your
+[57.1s] personal information on your everyday
+[58.8s] computer. Now, if you already have Open
+[60.6s] Claw set up, I'm going to pick up
+[62.1s] exactly where I ended the last video in
+[64.3s] Telegram, where my AI assistant just
+[66.6s] came to life. So, let's open Telegram
+[69.0s] and start building our trading bot.
+[71.0s] Okay, so here's where we left off with
+[73.1s] our Telegram bot. And as you can see,
+[75.5s] our AI agent quite literally just came
+[78.3s] to life. The only conversation we've had
+[80.2s] with our agent so far is starting up the
+[82.5s] connection between the agent and the
+[84.2s] Telegram bot. And then I told it one
+[87.2s] quick little thing that I wanted it to
+[89.4s] eventually become a trading bot and also
+[92.3s] be a GitHub contributor. But that's it.
+[95.2s] and the bot already knows enough to be
+[98.6s] able to ask me pretty intelligent
+[100.5s] questions on how to get there to become
+[102.6s] a trading bot and also become a GitHub
+[104.6s] contributor. So, let's start with just
+[107.8s] the trading bot side of things and
+[109.4s] answer these questions and you'll see
+[111.5s] how easy it is to actually interact with
+[113.9s] your AI assistant. It's really just like
+[115.8s] you're talking to a friend. So, we're
+[118.1s] going to say, "Hey,
+[121.0s] let's start with just the trading bot
+[123.0s] for now.
+[125.1s] And I already pre-wrote everything that
+[127.4s] I want to say to the agent, so you don't
+[129.3s] have to suffer through my horrible
+[132.3s] typing. So, we're just going to copy and
+[134.6s] paste that in. We have first the
+[136.5s] strategy. So, we're going to answer this
+[137.9s] first question where the bot asks, "What
+[139.8s] trading strategy do you want?" I want to
+[141.9s] stick to something that is very low risk
+[144.2s] for now as my agent's learning. And then
+[147.0s] as it starts to learn, which I'm going
+[148.6s] to tell it it needs to start learning.
+[150.3s] We'll get there in a second. Um, but as
+[152.3s] it does start to learn, we're going to
+[155.9s] up its trading capacity a little bit by
+[158.7s] adding in new trading strategies. But
+[161.1s] for now, we'll keep everything pretty
+[162.6s] simple. So, we'll do momentum trading on
+[165.1s] established tokens and then add just a
+[167.4s] few rules in there. So, we have that the
+[169.9s] token has to have at least 1 mil
+[171.7s] liquidity. So, I want to make sure that
+[173.6s] it is a very liquid token. It's been
+[176.1s] trading for some time. It needs to be at
+[177.6s] least 24 hours old. Um, and it has to
+[180.6s] have clear volume trends. So, this is
+[182.6s] just making things a little bit more
+[184.7s] secure. I don't want my bot to get into
+[186.6s] anything that's volatile or risky right
+[188.6s] now. I just wanted to focus on learning
+[190.8s] trading and testing some things out.
+[192.8s] Okay. So, the next question that it asks
+[195.4s] is on the wallet. So, for the wallet,
+[198.3s] I'm going to have my bot make itself
+[199.9s] one. Let's see if it's actually able to
+[201.4s] do it. Um, if not, then I can just give
+[203.4s] it the private key of another wallet.
+[205.0s] But I'm going to tell it that it needs
+[207.0s] to create one and then tell me the
+[208.2s] public key so then I can fund it for the
+[210.2s] bot. The next question is risk and
+[213.0s] capital. Um we're just going to do very
+[216.3s] basic. I'll start it with $500 capital.
+[220.2s] Add some additional constraints just to
+[222.4s] make sure that I doesn't lose all of my
+[224.2s] money. Um make it a little bit safer
+[226.8s] here. And then the next section is any
+[229.9s] decks that you want to target. So we're
+[231.8s] going to use Jupiter. I'm going to tell
+[233.4s] it to exclusively use Jupiter. Um, just
+[236.5s] because Jupiter does aggregate for the
+[239.3s] best prices automatically. It's a swap
+[241.4s] aggregator, so we'll use that. Okay.
+[245.5s] Now, that's answering all of the bots
+[247.4s] questions for the trading bot. Now, I'm
+[249.0s] just going to add a few other
+[250.4s] constraints. So, I do want to make sure
+[252.4s] that this bot is running continuously
+[254.5s] and constantly monitoring markets. So,
+[257.0s] I'm going to add another section to run
+[258.9s] continuously. And I'm going to tell it
+[260.6s] to do that by running a Damon process,
+[263.8s] monitoring the markets, checking the
+[265.4s] positions every 10 seconds, using
+[267.9s] docker.art if it crashes, have heartbeat
+[271.4s] logs every 5 minutes, maintain a state
+[273.8s] file to survive restarts, and I need it
+[276.6s] to alert me. I'm going to make this just
+[278.6s] Telegram cuz that's all I have set up
+[280.6s] actually. So, we'll do alert via
+[283.3s] Telegram for all important events. and
+[285.5s] then only stop when I tell it to or if
+[289.0s] some critical error happens. So, just if
+[293.4s] you are coming here and you're not
+[294.7s] technical, um just some background
+[296.7s] information on what a Damon is. A Damon,
+[300.4s] it's basically just a background worker
+[302.0s] program on your computer. It runs
+[303.5s] invisibly and automatically, kind of
+[306.2s] like how your heart beats without you
+[307.5s] having to think about it. So, we're
+[308.6s] going to make sure that there is a Damon
+[310.4s] process constantly running with this
+[312.2s] bot. And then the next thing that we're
+[315.2s] going to look at is I just want to make
+[317.5s] sure that my bot's constantly learning.
+[319.1s] So I want it to get better with trading
+[320.6s] as it goes, which is why I have a lot of
+[322.6s] constraints right now and I don't have
+[324.2s] any advanced strategies spelled out at
+[326.0s] the moment. So I'm going to add a
+[327.6s] learning section. I wanted to create a
+[329.0s] trading.md file and document all of the
+[331.7s] trades and lessons that it's learned as
+[333.9s] it continues to trade and then also
+[335.9s] research market trends and document them
+[338.4s] and then reference them as they trade.
+[340.6s] So, that's kind of my background for my
+[342.8s] trading bot. And I just I'm going to
+[344.5s] submit this and show you how easy it is
+[346.6s] to actually get your AI assistant to
+[348.7s] start doing things for you. It's really
+[350.7s] just like texting a friend and then it's
+[353.2s] going to do what you ask and it just has
+[355.8s] to have the proper resources. So, just
+[358.7s] to recap from our last video, this is
+[360.6s] running on a virtual machine with none
+[363.1s] of your personal data on it. So, if you
+[365.0s] do need it to have access to some
+[366.6s] things, you're going to have to download
+[367.8s] and log into those accounts on this
+[369.7s] virtual machine. But for now, it's just
+[371.9s] creating a trading bot. It doesn't
+[373.3s] really need access to anything at the
+[374.7s] moment. So, we can let it run as it's as
+[377.6s] it is. You can see my bot's already
+[379.7s] typing back to me. So, let's see what it
+[382.0s] has to respond to all of the data I just
+[384.2s] gave it. And now our bot responded. And
+[386.2s] you can see it's quite intelligent. Um,
+[388.8s] it knows that it needs to install the
+[390.8s] Salana CLI to be able to generate a
+[392.7s] wallet. So the first step it did was
+[394.9s] install the Salana CLI. Then it was able
+[397.3s] to create a wallet, returned the
+[399.4s] wallet's public key here, and then it
+[402.5s] stored the private key securely. And
+[405.0s] then it set up the bot project. So it
+[407.3s] wrote the core code for the bot. And
+[410.2s] then it took into consideration
+[412.6s] everything that I wanted it to to be
+[414.6s] able to create the bot. And then all we
+[417.0s] have left to do to start trading is to
+[419.0s] fund the wallet and then tell it to
+[420.9s] start trading. So
+[423.5s] let's just see exactly what it did. So
+[425.5s] let's say
+[427.8s] how did you go about writing your code
+[432.1s] for the bot? And let's also ask do you
+[436.5s] need any more information
+[442.6s] from me to be able to trade to your best
+[447.4s] ability?
+[454.4s] And
+[456.0s] you can see once we did the hard part of
+[459.0s] setting up our virtual machine,
+[460.5s] installing Open Claw, and then being
+[462.0s] able to connect it to Telegram, quite
+[464.6s] easy to kind of ask your AI assistant,
+[467.3s] anything that you need it to do. So now
+[469.8s] we have a bot that's ready to start
+[471.8s] trading for me. And as it continues to
+[474.3s] trade, I can monitor it and I can adjust
+[476.5s] its trading strategies. I can feed it
+[478.4s] new information that I want it to learn
+[480.5s] and I can just keep updating it to make
+[482.8s] it a better trader. I can also give it
+[485.6s] my trading preferences. I can give it
+[488.7s] access to what my current portfolios
+[490.6s] look like so it understands my risk
+[492.2s] tolerance and things that I am
+[493.8s] interested in. And it'll start to learn
+[495.8s] my behavior and continue to adjust to
+[497.9s] that. You can see it explained the code
+[499.5s] that it wrote. So it's using the Jupyter
+[501.4s] API dex screener for token data,
+[503.6s] Node.js. It's using PM2 to create and
+[508.2s] run a Damon. It has modular code created
+[512.4s] to be able to do all of the functions
+[514.6s] that it needs to to accurately trade on
+[516.6s] chain. And it implemented the risk
+[518.5s] parameters that I suggested. Now, it
+[520.8s] even knows how to optimize its trades.
+[523.1s] So, it's already asking for a better RPC
+[525.2s] endpoint. So, the Salana RPC does have
+[528.4s] rate limits. If I pay for an RPC and I
+[530.7s] give it that RPC API, it's going to be
+[533.0s] able to trade better because it won't
+[535.4s] run into these rate limits and it will
+[537.2s] have faster execution. And the bot
+[538.8s] already knows this. I didn't even have
+[539.8s] to tell it. Um, and then it's saying
+[543.8s] more API access, like do I have a
+[546.4s] Twitter API? So, it can scrape Twitter
+[548.3s] for current sentiment of tokens before
+[550.8s] it trades. So, it's pretty knowledgeable
+[553.1s] and it knows how to get better as well.
+[555.0s] And it's asking for that additional
+[556.6s] information. So, I can gather an RPC
+[558.9s] API. I can gather an Twitter API as well
+[562.4s] and give it to my bot so it can perform
+[565.4s] a little bit better. And it's still
+[566.9s] asking just more personal information.
+[568.9s] So, I can just keep talking to this
+[570.5s] until I get it perfect to how I want it
+[573.7s] to trade. And then as soon as I'm ready,
+[575.4s] I'll fund it and then ask it to start
+[577.0s] trading. And it's as easy as that. So,
+[580.1s] there is making a trading bot on Salana.
+[583.0s] And the reason that we're doing our
+[584.7s] trading bot on Salana is because by
+[587.8s] using Salana, it's able to execute
+[590.2s] trades based on its own wallet's private
+[592.3s] key. And it's also able to trade markets
+[595.1s] 24/7. And it has access to a lot of
+[598.0s] different markets, just not just crypto
+[600.7s] markets, but also stocks because there
+[603.0s] are X stocks now on Salana. So now my
+[605.5s] bot is going to be trading on Salana
+[608.2s] once I get this wallet funded. So stay
+[611.3s] tuned for how it does and how I continue
+[614.2s] to improve this bot.

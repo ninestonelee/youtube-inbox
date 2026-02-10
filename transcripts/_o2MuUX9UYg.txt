@@ -1,0 +1,452 @@
+[0.2s] So, it's been about a week since I
+[2.2s] declared Cling 3.0 the new benchmark for
+[5.0s] state-of-the-art AI video. And well, I
+[7.4s] mean, it's been a week, and that
+[9.6s] basically equals about 3 months in AI
+[12.0s] time. So, yes, we've already got a new
+[14.5s] challenger to the throne. Bite Dance is
+[17.0s] striking back hard with Seance 2.0. And
+[20.9s] although Seance 2.0 is not released as
+[23.9s] of this video. I do have some exclusive
+[26.6s] info, full walkthrough of all of the
+[28.7s] features, a likely release frame, and a
+[31.7s] bunch of examples for us to check out
+[33.4s] today. With that, get your dancing shoes
+[35.7s] on. It is time to tango.
+[38.5s] Briefly, just to bring us up to speed,
+[40.5s] seed is Bite Dance's frontier lab. Uh
+[43.2s] much like Google's deep mind, it focuses
+[45.9s] on a number of AI projects including
+[48.1s] LLMs, real time and of course image and
+[50.9s] video which is you know the thing that
+[52.5s] we'll be looking at here today. Image
+[54.2s] and video are split into two different
+[56.1s] products with seed. There is seed dream
+[58.3s] for images and seed dance for video and
+[61.5s] I I constantly get the two of them
+[63.0s] screwed up. Now the previous version of
+[65.4s] seed dance which was 1.5 was released uh
+[68.5s] about 2 months ago and introduced native
+[71.1s] audio. So with this 2.0 release, bite
+[73.9s] dance seems to be pacing almost foot
+[76.0s] forfoot with cling who I mean obviously
+[78.4s] released their 2.6 model around the same
+[81.0s] time and of course have just released
+[83.0s] their 3.0 model and just like cling 3.0
+[86.6s] it is clear that bite dance has been
+[88.7s] cooking because well I mean c dance 2.0
+[91.5s] looks pretty jaw-dropping. So I reached
+[94.0s] out to my contact at bite dance to get
+[95.8s] some internal documents to see exactly
+[97.8s] what 2.0 0 is capable of, what its
+[100.1s] feature set is, and well, I mean, buckle
+[101.8s] up because this one is packed. So, at
+[104.5s] baseline, Cance 2.0 is multimodal and
+[107.8s] does have an omni model and supports
+[110.1s] four types of inputs: image, video,
+[112.7s] audio, and text. And well, of course, as
+[115.0s] they say, uh, with richer expression,
+[116.8s] and more controllable generation. I
+[118.6s] mean, they every every one of them
+[120.1s] always says that. In this case, it's
+[121.4s] actually kind of true. And here's the
+[123.0s] kind of crazy part. It can support up to
+[125.0s] nine images and three videos per input
+[128.3s] reference. So for a total of like 12
+[130.6s] input references. Additionally, as
+[132.6s] mentioned, it does support audio input
+[134.4s] at a range of 3 seconds up to 15 seconds
+[137.4s] and outputs at a selectable range of 4
+[140.2s] seconds up to 15 seconds and does do so
+[143.0s] with native audio. So kicking off on the
+[145.4s] very basic level with one of their
+[147.1s] examples, uh here is image to video 8
+[149.5s] seconds.
+[158.1s] So yeah, a woman in a red dress drying
+[160.4s] some white shirts for in my head cannon,
+[163.0s] a man in a blue business suit. I mean,
+[165.0s] overall, nothing, you know, completely
+[166.8s] mind-blowing here. It looks very good.
+[168.7s] We're going to start ramping things up
+[170.2s] as we go along. Staying with image to
+[172.5s] video, but adding in a new wrinkle, we
+[174.3s] of course have an image here of the Mona
+[176.0s] Lisa and uh, you know, a glass of soda
+[179.2s] in a can. So running this
+[194.7s] >> overall, I do have to say, you know,
+[196.2s] pretty decent example here. I do like
+[198.1s] the fact that the Mona Lisa kind of, you
+[199.8s] know, keeps with a 2D plane, at least
+[201.6s] within her face. Uh, and then, of
+[203.5s] course, we get a new and novel element
+[204.9s] with our thirsty cowboy entering frame.
+[207.5s] Now, I actually have to give Bite Dance
+[208.8s] some props here for showcasing this
+[210.6s] particular output, considering that
+[211.9s] there is a little bit of AI wonk in it.
+[213.9s] Uh, in that as our cowboy enters frame,
+[216.5s] if you notice, he's actually holding a
+[218.6s] glass. And then, of course, as he
+[220.2s] reaches across, the glass decoheres and
+[222.6s] then he ends up grabbing the glass
+[223.8s] that's on the table. I think that's a
+[225.4s] little bit showcasing how the model act,
+[228.2s] you know, works essentially that there
+[229.7s] is kind of a a reasoning model that's in
+[231.9s] there somewhere. It's like our guy is
+[233.4s] holding a glass. as it just gets a
+[235.2s] little tripped up as he enters frame.
+[237.7s] Now, there are ways to fix that that
+[239.3s] we'll be taking a look at later on. I
+[240.8s] just wanted to kind of point that out
+[242.0s] that uh I appreciate the fact that we're
+[243.9s] not, you know, cherry-picking the best
+[245.5s] of the best. I think that sets
+[247.2s] unrealistic expectations. Next up, an
+[249.9s] example on holding stylistic
+[251.8s] consistency. We have this, you know,
+[253.3s] sketch image of this woman walking in
+[255.2s] front of I mean to me it reads as some
+[258.2s] kind of European city. So running this
+[260.3s] as a first frame image to video along
+[262.6s] with the prompt of a woman walking down
+[264.6s] a 19th century London street, we end up
+[267.4s] with this showcasing not only is the
+[269.4s] model able to uh you know stylistically
+[272.7s] hold on to that initial aesthetic, but
+[274.8s] also introduce new and novel things like
+[276.7s] the cars and the background characters
+[278.8s] appropriate to that prompt without again
+[281.4s] changing style. So, bringing a few of
+[283.7s] those things together and introducing
+[285.7s] the multi-shot, which of course allows
+[287.6s] for like kind of a director mode within
+[289.8s] those 15 seconds, um, we end up with
+[293.0s] this, which, uh, this looks particularly
+[296.1s] impressive.
+[306.6s] I I got to say, this one is pretty
+[308.2s] insane. I love this speed ramp here. I
+[310.2s] think this looks so good. Um, now there
+[312.6s] is like one little hiccup in here you
+[314.6s] might have caught. We'll talk about that
+[316.2s] in a little bit. But in terms of prompt
+[318.2s] adherence, it not only catches the angle
+[320.6s] shift to a side tracking shot, but it
+[323.3s] also catches the roadside fruit stall
+[325.5s] with apples and oranges, which uh, as a
+[328.5s] reminder was not in the initial input
+[331.0s] image. So again, those were examples in
+[333.4s] kind of the more traditional workflow
+[335.4s] method of an image reference and a text
+[337.7s] prompt. Um, again, impressively so,
+[339.8s] don't get me wrong. But where things get
+[341.7s] really exciting is with the multimodal
+[344.6s] aspects. Kind of the omnimodel thing of
+[346.6s] blending together multiple references.
+[349.0s] Take for example these four images. Kind
+[351.2s] of a first person POV survival game kind
+[353.8s] of vibe. Uh, or just a Friday night that
+[356.9s] got super out of control. Uh, side note,
+[359.0s] what's up with this red plastic bag? Uh,
+[361.6s] do I want to know what's inside of it? I
+[363.1s] probably don't want to know what's
+[364.0s] inside of it. Well, anyhow, taking these
+[366.0s] four images and then uh referencing
+[368.9s] taken by someone, I presume a dev in the
+[371.7s] seed offices. Um, you know, to be
+[373.4s] honest, looking at this footage, this
+[374.4s] could be a survival game all to itself.
+[376.5s] Anyhow, taking this footage and then
+[378.4s] applying it in, we end up with 169 video
+[381.5s] that not only follows that, you know,
+[383.8s] camera tracking path, but also hits each
+[386.7s] one of those four input images. By the
+[388.5s] way, I've decided that uh it's
+[390.2s] recyclables in that red bag. whatever
+[392.5s] monster lives out in these woods,
+[394.1s] echofriendly. Pushing it a bit further,
+[396.2s] we can also do full video restylizing of
+[399.0s] an input video. Actually, I got to give
+[400.6s] it up to the C dance team here uh taking
+[403.3s] one of my favorite uh pet projects here
+[406.1s] of the severance elevator scene. Uh this
+[409.4s] one is particularly tough as you know,
+[411.4s] we have Inie Mark here, full camera
+[413.6s] rotation that goes around him and then
+[415.6s] he steps out of the elevator. So, this
+[418.1s] has always been a, you know,
+[419.3s] particularly challenging videotovideo
+[421.7s] test. So, taking an image of this way
+[423.8s] too handsome chap who definitely played
+[425.6s] in at least one World Cup game, this
+[428.1s] generated image of an elevator, and this
+[430.6s] rather bland hallway with elevators that
+[432.5s] clearly take you to the back rooms, we
+[434.7s] end up with this. And this is really
+[437.3s] good. Not only do we maintain character
+[439.2s] consistency in that full 360, but even
+[442.2s] as he steps out into the hallway, and
+[443.8s] yes, we do get the full like hallway
+[445.6s] that was called out for, the character
+[447.6s] is remaining rock solid. We've run this
+[449.9s] test a number of times on the channel in
+[451.8s] the past, and like it's never it's this
+[454.2s] is the best it's ever looked. Furthering
+[456.3s] on, we do of course have an example of a
+[458.2s] dancing Tik Tok girl. I mean, I know
+[459.8s] that these examples are a bit
+[461.4s] overplayed, but they are really good to
+[463.5s] showcase motion. And also it's bite
+[465.4s] dance. So if anyone gets a pass on the
+[467.4s] dancing Tik Tok girls, it's them. What
+[469.6s] was particularly interesting to me was
+[471.7s] taking this, you know, generated image,
+[473.1s] you know, pop star kind of ridiculously
+[475.7s] long fingers on this one, almost
+[477.1s] creepily so, but I'm not going to I'm
+[478.8s] not going to judge the image here, but
+[480.7s] using her as a reference image. I'm
+[483.0s] really impressed with not only how it's,
+[484.7s] you know, capturing obviously all of the
+[486.2s] dancing motion, but also tracking all of
+[488.5s] the camera movement as well. Uh, this is
+[490.8s] pretty impressive. And and it gets
+[492.6s] crazier because we can take real
+[494.6s] footage, and I do have to point out,
+[495.8s] yes, this is real footage. This is like
+[497.4s] two dudes uh doing a choreograph scene
+[499.3s] in front of a green screen, not AI
+[501.4s] generated. Um and then replacing them
+[504.2s] with these two characters and then
+[506.2s] applying a another video reference of
+[508.6s] these flowers in a vase, which clearly
+[510.6s] has nothing to do with any of our other
+[513.1s] inputs. We end up with this generation
+[515.3s] which takes the choreograph movement of
+[517.3s] our, you know, two real guys and also
+[519.6s] applies the camera rotation of our
+[522.9s] flowers in a vase. Now, I'll admit, is
+[525.4s] this generation perfect? It is not. But
+[527.7s] we're going to take a look in a little
+[528.6s] bit at how you can turn up the intensity
+[530.2s] knob a bit uh to kind of end up with
+[532.3s] some much more impressive results. So,
+[534.5s] one thing that I noticed about this
+[535.8s] model is that it does kind of seem to
+[537.5s] have a bit of an opinion in terms of
+[539.8s] like what's going to look best for your
+[542.0s] output. So, taking this video input, I'm
+[545.0s] not sure if this is like a Ready Player
+[546.7s] 1 Minecraft World mashup or if you know,
+[548.8s] this is from somewhere else. Uh, but you
+[551.1s] know, clearly it has a very Ready Player
+[553.0s] One vibe to it. And clearly we this is
+[555.0s] Minecraft World. Um, so taking this
+[557.8s] video and then giving it I mean pretty
+[561.2s] similar image references for tent poles.
+[564.2s] Uh, and then running this, we end up
+[565.8s] with this, which is pretty interesting
+[567.8s] because it's actually giving us all of
+[569.3s] the beats of our reference video. Uh but
+[572.6s] it's not one to oney anything like the
+[575.5s] uh image of our opening guy is not the
+[578.9s] same. It's the same guy but it's not the
+[581.0s] same like essentially first frame image
+[583.4s] as our input image and is also not
+[586.6s] trying to like reskin or retexturize our
+[589.2s] input video. So this is essentially
+[591.6s] doing something else. One place you can
+[593.9s] really notice it is taking this 3D
+[595.9s] previs footage. um you know obviously
+[598.3s] two you know dudes fighting uh with
+[600.0s] swords uh very red versus blue 2.0 0 if
+[603.0s] you will and then uh giving the model
+[606.2s] four input references of these two
+[609.3s] characters and I don't think anything is
+[610.6s] like frame referencing here but so you
+[613.0s] know combining these two together we end
+[615.4s] up with this which is actually a pretty
+[617.4s] cool stylized animated look um but you
+[620.5s] know you'll note that it it's not
+[622.7s] following the same camera movement um
+[625.1s] like it's hitting the same beats of the
+[626.6s] fight but it's not actually following it
+[628.6s] necessarily one to one. It's almost as
+[630.9s] if the model is like, "Listen, I know
+[632.7s] I'm not going to be able to handle that,
+[634.2s] so this is what I'm going to give you
+[635.5s] instead." I'll be curious to see if
+[637.1s] there's some sort of slider in terms of
+[638.6s] model temperament uh that we can adjust
+[641.8s] here. But, I mean, even left to its own
+[643.4s] devices. Uh I think the model does some
+[645.8s] pretty insane stuff. Uh Yao Guang ended
+[648.7s] up uh generating up this image or this
+[651.0s] video, I'm sorry. Uh based off of uh two
+[653.8s] input images, essentially what would
+[656.2s] cost first and last frame. Uh, this
+[658.8s] generation kind of blew me away.
+[675.7s] I mean, that is pretty remarkable on
+[677.8s] first pass. And like I I've got a couple
+[679.6s] of notes. I do not mean any of this in
+[681.8s] any kind of dismissive way, but I mean,
+[683.8s] if you were to nitpick, there is like a
+[685.8s] little decoherence on the knife here as
+[687.8s] uh it sort of enters our ninja guy. You
+[690.4s] might claim some physics problems as she
+[692.3s] jumps up onto this table here. I do love
+[694.7s] the fact that the table like the the
+[696.1s] cups on the table actually react uh to
+[698.6s] her stepping on it. And then the jump
+[700.2s] off um does feel well I mean to be
+[702.7s] honest like you might think of it as
+[705.0s] feeling unrealistic really. it. To me,
+[707.4s] it feels like wooa like wire work more
+[709.5s] than anything. I mean, I think that this
+[710.9s] is actually the style that they're going
+[712.5s] for here. There's also kind of a weird
+[714.3s] cut that ends up happening at the 4se
+[716.3s] secondond mark. Uh, but then that is
+[718.1s] followed by one of the most impressive
+[720.6s] uh AI generated kicks I've ever seen.
+[723.4s] Man, like that ninja guy really takes it
+[725.2s] in the chest. Overall, that's one thing
+[726.9s] that I have noticed in a lot of these
+[728.3s] outputs is that the model is really good
+[730.3s] at, you know, the physicality of action
+[732.6s] sequences. like this this zombie goes
+[734.5s] down like a like like a sack of meat.
+[736.9s] All that said and based off of what
+[738.7s] we've seen, look, I don't think that
+[740.2s] you're necessarily going to be
+[741.7s] one-shotting amazing like fight
+[743.4s] sequences. That said, I think that with
+[745.9s] some clever editing, you know, you can
+[747.9s] pull off something pretty impressive.
+[750.2s] Uh, as Chen Lock showcases here, with
+[753.6s] this pretty impressive fight sequence,
+[755.6s] like I don't think that this is a
+[757.3s] one-shot. And I think this is probably
+[758.7s] multiple generations that were strung
+[761.6s] and edited together. So, um, look, at
+[763.9s] the end of the day, it's probably still
+[765.0s] going to take a little elbow grease on
+[766.7s] your part to pull something like this
+[768.2s] off. I'll have this linked down below.
+[769.8s] This is a pretty this is a pretty great
+[771.0s] sequence. So, while Cance 2.0's internal
+[774.2s] editor might show up to work drunk a
+[775.8s] couple of times, what editor doesn't?
+[777.6s] Um, that's not to say that it can't do
+[779.9s] some really impressive stuff. For
+[782.2s] example, one of the most interesting
+[784.2s] things in the model is uh the ability to
+[786.5s] subvert the plot as a prompt. Uh so
+[789.0s] taking this this is actually like stock
+[790.5s] footage. I'm pretty sure we've run this
+[791.7s] on the channel in the past at one point
+[793.0s] or another. Um you know this guy who is
+[795.4s] who's clearly not a bad guy, but by
+[797.8s] running a subvert the plot prompt and
+[799.4s] then providing it with details turning
+[801.2s] into a snack commercial, we end up with
+[803.6s] this
+[818.2s] I mean, that is really impressive
+[819.8s] considering that our female character
+[821.6s] back there is really only in focus for
+[824.8s] like a handful of frames before going
+[826.9s] out and the model is still able to pick
+[828.5s] up who she is uh later on in the
+[831.0s] generation uh you know and remember
+[832.7s] essentially where she's sitting and
+[833.8s] everything else. That is really
+[835.4s] impressive. utilizing that same feature
+[837.3s] or at least the basic principles of it.
+[838.9s] We can also do things like use our first
+[842.0s] frame of a video as the last frame of a
+[844.6s] video that does not exist. So like a
+[846.4s] little bit of time traveling really. So
+[848.2s] taking this shot of this rather careless
+[850.7s] escapeer leaving uh sunflower petals all
+[853.2s] over the place, maybe that's what was in
+[854.9s] the red bag that we saw earlier in the
+[856.8s] video. We can create a shot of our
+[859.0s] skateboarder buying uh those sunflowers
+[862.3s] and then jumping on his skateboard. And
+[864.7s] then as the generation concludes the
+[866.7s] last frame of this is actually the first
+[868.3s] frame of our initial video. And also yes
+[871.4s] the model is capable of doing video
+[873.5s] inpainting features as well. Uh taking
+[875.5s] once again I think stock footage here of
+[878.2s] I don't know this Victorian lady in a
+[880.4s] lake. If you see her by the way do not
+[882.2s] get in that lake. She is a ghost and she
+[883.9s] plans to drown you. So, by giving it the
+[885.9s] prompt of changing the hairstyle of the
+[888.2s] woman to long red hair and then adding
+[890.5s] in a great white shark, we do indeed end
+[893.0s] up with the Gothic Victorian Jaws movie
+[895.1s] we never knew we wanted. Now, once
+[896.9s] again, this does showcase the model
+[898.6s] making changes on its own in order to
+[900.9s] accommodate your prompt. Uh, I do think
+[902.8s] that it ended up sort of changing into
+[904.5s] much more of a vertical framing for our
+[908.5s] our ghost woman there. Uh, in order to
+[910.6s] allow for Jaws to arrive behind her. Uh
+[913.6s] but overall man, yeah, like penny
+[915.0s] dreadful but with a shark. Yeah, I am
+[916.8s] into it. So yeah, all very impressive
+[919.6s] and it probably does very much have you
+[921.2s] wondering, well when is it available?
+[923.1s] Well, hopefully not too long. The model
+[925.8s] is currently available on the bite dance
+[928.4s] Chinese platform Jimming and is expected
+[930.8s] to roll out globally soon. My sources
+[933.8s] tell me that the model is still being
+[935.4s] optimized and that we'll see it in the
+[937.7s] west at least for early testing sometime
+[939.9s] next week. And I did catch an
+[941.7s] unsubstantiated whisper that uh this is
+[944.5s] outside of my bite dance contact, so
+[946.6s] take this as you will, but that the API
+[948.6s] will go out on February 24th. Now, as a
+[951.9s] general PSA and word of warning, uh
+[954.6s] there are of course already a number of
+[956.2s] platforms claiming to have access to
+[958.5s] Cance 2.0. Uh really just avoid them.
+[962.1s] Generally, what you're going to get is a
+[963.8s] video served up that is actually from
+[965.4s] another model or they might be using
+[968.1s] some kind of like janky API call that
+[970.3s] honestly will get shut down very soon.
+[972.3s] Uh, trust me, just stay away from them.
+[973.6s] You're you're going to end up wasting
+[974.6s] your money. In the meantime, C Dream has
+[977.5s] been released. This is the image model.
+[979.1s] It's kind of like Nano Banana E. Uh,
+[981.2s] we'll take a closer look at that when I
+[982.6s] get access to the full suite for a
+[984.6s] hands-on review. I'm hoping that should
+[986.7s] happen pretty soon. So, yeah, we'll
+[988.1s] revisit a lot of these concepts in that
+[990.4s] video. And I mean, I can guarantee you
+[991.8s] you're going to see a lot of
+[992.6s] flamethrower girl. That said, any way
+[994.6s] that you look at this, this is a
+[996.1s] tremendously exciting model. And I mean,
+[998.1s] to be honest, we're not even done yet.
+[999.9s] We do also know that Tensson is also
+[1002.0s] working on a big update to Hunan. So,
+[1004.2s] well, I mean, to be honest, they've got
+[1005.7s] some pretty big shoes to fill now. And
+[1007.7s] of course, a lingering question in the
+[1009.2s] back of everyone's mind. It's like, what
+[1011.0s] is V4 going to look like? Certainly, a
+[1014.0s] new bar has been set between Cance 2.0
+[1017.0s] and Cling 3.0. And just to put a flag
+[1019.4s] down, it is only February. Yeah, we are
+[1022.5s] in for a wild ride, folks. Uh, and on
+[1025.2s] that note, as always, I thank you for
+[1026.8s] watching.

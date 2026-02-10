@@ -1,0 +1,204 @@
+[0.2s] Look at the screen.
+[1.4s] >> All right, let's get right into it.
+[3.3s] While we've all been busy playing with
+[4.6s] AI chat bots, you know
+[5.9s] >> that is the standard video Notebook LM
+[8.2s] generates. It's static. It's boring.
+[10.2s] It's a slideshow. Now look at the this.
+[12.7s] >> The clock just hit zero. While you were
+[16.1s] watching AI chat bots write emails and
+[18.7s] generate art, the world changed
+[21.4s] underneath your feet.
+[23.3s] >> This is what we are building today.
+[25.2s] motion, high resolution, voice matching
+[27.8s] visuals, and we are doing it for free.
+[30.8s] This isn't a one-click lazy method.
+[32.9s] Those don't work. This is a professional
+[35.1s] workflow. Normally, creating a video
+[37.3s] like this takes 4 hours of manual
+[39.3s] editing and asset hunting. We're going
+[41.2s] to do it in 10 minutes of active work.
+[43.5s] I'm going to show you the exact path. No
+[46.5s] theory, just clicks. Stay [music] with
+[48.7s] me until the very end. There is a
+[51.3s] specific sync trick during the final
+[53.0s] assembly that gives it that premium
+[54.9s] broadcast feel. Let's get to work.
+[57.0s] [music]
+[59.1s] First tool, Notebook LM. This is the
+[62.1s] brain of the operation. Go to notebook
+[64.2s] LM. Sign in. Most people use chat GPT
+[67.8s] for scripts. That's a mistake. ChatgPT
+[70.4s] guesses. Notebook LM is source grounded.
+[73.8s] It only knows what we feed it. That
+[75.3s] means no hallucinations, just facts.
+[78.0s] Click create new notebook. We need
+[80.0s] sources. We aren't going to guess what
+[82.0s] works on YouTube. We're going to steal
+[84.2s] ethically from what is already winning.
+[87.3s] Open a new tab. Go to YouTube. My niche
+[90.6s] today is quantum computers and AI. Type
+[94.0s] it in. Search. Look at the results.
+[97.5s] Millions of views. But some of these are
+[100.0s] 2 years old. Useless. Technology moves
+[103.3s] too fast. Go to filters. Click upload
+[106.4s] date. Select this month.
+[109.3s] Now we have fresh data.
+[111.8s] We have the current winners. Right click
+[113.8s] on the best videos. Copy link. Go back
+[117.4s] to notebook LM. Paste. Do not stop
+[120.5s] [music] at one. I'm doing a few for this
+[123.3s] demo. You need to do at least 10. The
+[125.8s] more data you feed it, the sharper the
+[127.7s] output. Once your links are in, hit
+[129.4s] insert. The sources are loaded. We have
+[132.2s] the knowledge. But we don't have a plan.
+[136.0s] We cannot just summarize these videos.
+[138.2s] We need a unique angle. I'm pasting in
+[140.5s] master prompt number one. I put [music]
+[142.2s] this in the pinned comment. Don't change
+[144.8s] a word of it. Hit enter. Look at what it
+[147.4s] does. It analyzes the transcripts. It
+[149.9s] finds the hooks. It finds the retention
+[152.2s] gaps. It tells us exactly how to
+[154.3s] structure the video to keep people
+[156.1s] watching. It's not guessing. It's
+[158.2s] engineering a winner based on data. We
+[160.9s] have a strategy report now. But
+[164.6s] notebook LM cannot read a report to an
+[167.0s] audience. We need to turn this report
+[169.0s] into a source [music] document. Look at
+[171.4s] the this. Click the save to note button.
+[174.1s] It's on the right side now. Saved. Now
+[177.9s] we need to convert that note into a
+[179.8s] source. Now the AI includes your
+[182.2s] strategy in its brain. We have the
+[184.2s] research. We have the strategy. But we
+[188.2s] still don't have the spoken words. We
+[189.6s] need a script optimized for voice over.
+[192.8s] I am pasting master prompt number two.
+[195.1s] There's a bracketed section at the
+[196.5s] [music] top. Fill that in with your
+[198.0s] specific topic.
+[200.3s] Hit enter. Watch this. It writes the
+[204.1s] script. It formats for teleprompterss.
+[206.2s] It selects the strongest hook from our
+[207.8s] strategy report. Perfect. Now we have
+[212.2s] text.
+[213.8s] Most people would try to make the video
+[215.3s] right here inside notebook LM. Do not do
+[218.5s] that. If you click generate video here,
+[221.6s] you get that [music] boring slideshow I
+[223.4s] showed you at the start. We want
+[225.0s] quality. So, we need to take this script
+[226.9s] out, copy the script, open a Google doc,
+[229.8s] paste it. We are done with notebook LM.
+[232.6s] We are halfway through. We just turned
+[235.0s] raw [music] YouTube data into a fully
+[237.0s] engineered script without writing a
+[238.8s] single word. If that workflow just saved
+[241.3s] you 2 hours of research, drop a like on
+[243.7s] the video. It tells me to keep finding
+[245.6s] these efficiency hacks for you. Let's
+[248.1s] build the assets. We have words, but we
+[250.9s] need a human voice. Go to Google AI
+[254.2s] Studio. Click the playground tab top
+[256.6s] left. Now, select text to speech. Select
+[260.4s] Gemini 2.5 Pro. This model is robust.
+[264.8s] Select single speaker. Here is the key.
+[267.6s] This tool gives us unlimited highquality
+[269.8s] generations. Better than the paid tools.
+[273.5s] Select a voice.
+[274.5s] >> Ready to build something awesome today?
+[276.1s] I like the deep American female voice.
+[278.9s] Enter your style instructions. Deep,
+[281.4s] authoritative, fast-paced.
+[284.2s] Now, do not paste the whole script. If
+[286.6s] you paste 8 minutes of text, the a I
+[288.8s] gets lazy at the end. Break it up. Copy
+[291.2s] the first 2 minutes from your doc. Paste
+[293.4s] it here. Generate. Listen to that.
+[296.2s] >> The clock just hit zero. While you were
+[299.4s] watching AI chat bots write emails and
+[302.0s] generate art,
+[303.3s] >> it breathes. It pauses. It sounds human.
+[306.6s] Download that file. Repeat for the rest
+[308.3s] of the script. Now we have audio. We
+[310.1s] have the voice,
+[312.1s] but we are blind. We need visuals to
+[315.0s] match the words. Go to LM Arena. This
+[318.3s] site lets us access the top paid models
+[320.6s] for free. I did a full walkthrough of
+[322.5s] this site. You can watch that video.
+[324.0s] Also, we're in battle mode. Switch it.
+[327.1s] Click direct chat. Select model. Gemini
+[329.9s] 3 Pro. This model understands complex
+[332.1s] [music] instructions.
+[333.9s] I am using master prompt number three.
+[336.3s] I'm entering the duration of my first
+[338.2s] audio clip. Let's say 2 minutes. I'm
+[341.2s] setting the clip duration to 5 seconds.
+[344.6s] Now we need image prompts and video
+[347.0s] prompts. But we can generate only
+[350.5s] 5-second video clips. If we ask for 96
+[353.4s] prompts for [music] 8 minute video at
+[355.0s] once, the logic breaks down. It hits
+[357.2s] token limits. The [music] creativity
+[359.0s] drops.
+[360.7s] We are going to batch it. I paste the
+[363.8s] first section of the script. Hit enter.
+[366.7s] Look at the output. It gives us a table.
+[369.7s] Column one, the script line. Column two,
+[373.4s] the image prompt. [music]
+[375.4s] Column 3, the video motion prompt. This
+[379.1s] table is your road map. We have the map,
+[382.2s] but we need the actual pictures. We need
+[384.5s] [music] consistency. Go to Google Flow.
+[387.1s] Sign in.
+[389.0s] Start a new project. Click the image
+[390.8s] tab. We're using the Nano Banana model.
+[394.4s] As you can see, we can use Nano Banana
+[396.5s] Pro model for free. It says zero
+[398.9s] credits. That means unlimited. Copy the
+[401.6s] first image prompt from your table.
+[403.4s] Paste it. Generate.
+[406.2s] Look at that quality. Clean, sharp. If
+[409.2s] you hit a daily limit on the Pro model,
+[412.0s] as my experience, it happens after about
+[414.1s] 20 images. Don't stop. Just switch to
+[416.8s] the standard Nano Banana model. It is
+[419.0s] still unlimited. It is still free.
+[421.4s] Download the image. Do this for your
+[423.3s] batch. We have images, but this is
+[426.3s] YouTube. We need motion. Go to Meta AI.
+[429.8s] Click create. Switch to video mode.
+[433.4s] This is the magic step. Upload your
+[436.0s] image from Google Flow. [music]
+[437.4s] Now go back to your table. Copy the
+[439.4s] video prompt. Paste it here. Hit enter.
+[441.8s] Wait a few seconds. Look at the result.
+[445.1s] The camera pans. The lights [music]
+[446.8s] shift. It is a video clip. Now download
+[450.2s] it. Rinse and repeat. Get the prompt
+[452.6s] from LM Arena. Generate the image in
+[455.0s] Google Flow. Animate it in Meta AI. Yes,
+[459.9s] it takes work, but it costs $0. We have
+[464.6s] voiceovers. We have video clips, but
+[468.6s] they are just files in a folder. Open
+[471.0s] your video editor, Cap Cut, Premiere,
+[473.8s] doesn't matter. Import everything.
+[476.2s] Here's the sync trick I promise you.
+[478.6s] Don't just drag everything onto the
+[480.1s] timeline.
+[481.7s] Open that table we generated in step
+[483.6s] five. It aligns the script line to the
+[486.2s] visual. Place your audio first. Lock the
+[489.0s] track. Now drop the video clips exactly
+[491.7s] where the table tells you because we
+[493.8s] generated them in 5-second chunks. They
+[495.8s] fit perfectly. Add your background
+[498.2s] music. Keep it low. Add a simple
+[501.3s] dissolve transition between clips.
+[503.9s] Export. You just built a broadcast
+[506.7s] quality documentary with zero budget. Go
+[509.7s] do it. See you in the next one.

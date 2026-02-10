@@ -1,0 +1,782 @@
+[0.0s] Imagine if you could combine Google's
+[2.1s] number one design agent, Stitch, with
+[4.6s] Google's anti-gravity. A new school
+[6.6s] dropped, which means that it is now
+[8.1s] possible, and it is a cheat code if you
+[10.6s] know how to use it correctly. So, in
+[12.2s] this video, I'm going to show you
+[13.0s] exactly how to combine Stitch and
+[14.7s] anti-gravity so you can create gorgeous
+[17.2s] designs faster than anybody else and to
+[19.5s] a better quality. And unlike other
+[21.0s] videos, I'm actually going to show you
+[22.2s] the full capabilities and how to host
+[24.8s] it. If you don't know who I am, my name
+[26.2s] is Jack Roberts. I'm currently in South
+[28.2s] Africa, hence the background. I built
+[29.8s] and sold my last tech startup with over
+[31.7s] 60,000 customers and now I run a 7
+[34.0s] figureure AI automation business. So, if
+[36.1s] you haven't already, grab that coffee
+[37.6s] like this one from South Africa and
+[39.4s] let's dive straight in. So, Google
+[40.6s] Stitch is Google's number one design
+[42.6s] agent. In simple terms, it is an
+[44.1s] AIdriven UI and UX design assistant that
+[46.9s] helps you make beautiful designs in
+[48.6s] minutes. You can build beautiful
+[50.3s] websites, stylish apps, you have
+[52.2s] something called 3x mode that let you
+[53.7s] build things three times at the exact
+[55.7s] same time. and it's also completely free
+[58.1s] to use. Some say also as well is powered
+[60.1s] by Gemini 3 flash which is at the moment
+[62.4s] the best UIUX model on planet earth. You
+[65.3s] can also extract design identities from
+[68.0s] images and websites instantaneously as
+[70.8s] well as do what we call multi-page
+[72.9s] generation and this is one of the
+[74.2s] looping skills that's going to blow your
+[75.9s] mind this video. And then we have Google
+[77.2s] anti-gravity, the big boy so to speak.
+[79.1s] And this can create amazing software and
+[81.3s] it can automate essentially anything
+[83.4s] that you can imagine which basically
+[84.8s] means that combining them together means
+[87.0s] that you can create, modify and iterate
+[89.6s] at scale. Add infin item as they say.
+[91.9s] And the thing that makes it possible is
+[93.4s] this selfbuilding loop between
+[95.8s] anti-gravity and Google stitch. Now you
+[99.0s] can replicate with this any style. You
+[100.6s] can build everything page by page and so
+[103.2s] much more. And this is all enabled by
+[105.4s] one thing that recently changed and it's
+[108.1s] this new stitch skill. And I call them
+[110.2s] the six power skills cuz it's six
+[112.0s] different capabilities now with an
+[113.6s] anti-gravity that basically lets you
+[115.6s] access unlimited project analysis. You
+[118.0s] can build react component systems.
+[120.6s] Stitch loops which is going to blow
+[121.8s] mind. We can enhance any prompt in the
+[124.0s] building of these websites in Stitch.
+[125.8s] And we can even create video
+[126.9s] walkthroughs for the stuff we make in
+[129.0s] Stitch. So with that in mind, let's
+[130.3s] unlock it. Now, the great news is
+[131.8s] there's only four things we need to do
+[133.8s] to leverage the capabilities of Stitch
+[136.3s] and anti-gravity. But if we don't
+[138.2s] understand some of the basics of Stitch,
+[139.9s] there's no way we can possibly leverage
+[141.7s] all these superpowers, which is why the
+[143.3s] first thing is building in Stitch. So,
+[145.4s] if you're pro Stitch, feel free to skip
+[147.2s] this section. I'll put a timestamps down
+[148.9s] below to make life easier. But the first
+[150.5s] thing I want to draw attention to within
+[151.9s] Stitch is this. So, you can give it two
+[154.0s] components. I'm also going to show you
+[155.4s] when you would go anti-gravity first in
+[157.2s] this video. Really important to
+[158.7s] understand. So you can add either an
+[160.5s] image or a website URL. So for example,
+[162.6s] why don't we take our beautiful speech
+[164.6s] tech startup glider just released in
+[166.2s] beta and let's give this as an example.
+[168.2s] So you come over here, you pick your
+[169.4s] input sources. You can give multiple and
+[171.3s] let's say that we want to look at this
+[172.2s] as a competitor URL. I can click on
+[173.8s] that. Now any prompt that I give them
+[176.4s] will basically lean on this style. So I
+[178.3s] might say something like, "Hey there, I
+[180.2s] would like you to build for me a
+[182.7s] three-page web app for Glider, which is
+[185.8s] a speechtoext software. And what I would
+[188.5s] like you to do is just make it like a
+[190.0s] three-page signup where I don't know you
+[191.7s] pick your plan and then maybe you do a
+[193.8s] little bit of customization and then
+[195.2s] maybe there's like a checkout page at
+[196.6s] the end. Awesome. Now, what I'm going to
+[198.9s] do as well is control A on this and say,
+[201.1s] "Hey, Jack, could you do me a favor?
+[202.5s] Could you just enhance this prompt,
+[203.8s] please, to make it more specific?" This
+[205.5s] is something in Glider. It's called
+[206.6s] aentic mode. It basically lets you
+[208.0s] highlight text and do pretty much
+[209.3s] anything that you want to. Cool. That's
+[211.0s] really decent. And then we can just send
+[212.1s] this one off. And there we go. And also,
+[213.7s] you'll notice that we've got the Gemini
+[215.2s] 30 flash mode, which is really cool. Oh,
+[217.0s] and if you're wondering why it's called
+[218.0s] Jack, you can pretty much set the name
+[219.5s] of whatever you want to within GLAD.
+[221.1s] It's very, very cool. And just like
+[222.2s] this, guys, we're now rocking and
+[223.4s] rolling. And by the way, if you wonder
+[224.3s] what the cap is guys, we're in South
+[225.9s] Africa. Very, very beautiful. Met a lot
+[227.8s] of people in AI space this uh this week.
+[229.9s] It's been awesome. But that's got
+[231.1s] nothing to do with this wonderful
+[232.4s] website here. So, look at this. It's
+[234.0s] designed all three things simultaneously
+[235.9s] for us, right? So, select your plan,
+[237.3s] which is cool. You've got these
+[238.2s] wonderful things. Interestingly, it's
+[239.7s] pulled this from the website. So, this
+[241.1s] you can use for free, but it's obviously
+[242.6s] got a paid version to it. Enterprise
+[244.8s] custom. And again, this is really
+[246.5s] freaking sick. So, this is exactly how
+[247.8s] it works. Now, what you can do with this
+[249.2s] in within Stitch is you can select
+[250.6s] things like this, which selects it. And
+[252.1s] then I might say, see, you got this 3x
+[253.8s] thing down here, which means it gives
+[255.0s] you three alternatives. I might say
+[257.0s] something like, "Hey, dude, could you
+[258.5s] add just like a really interesting,
+[260.1s] beautiful image at the top and maybe add
+[262.7s] make the button, you know, multicoloric
+[265.4s] so it kind of like has a nice kind of
+[267.0s] vibrant animation style to it, please."
+[269.0s] And then let's also just have fivestar
+[270.9s] testimonial at the bottom that make that
+[272.5s] looks great. So the idea is you can give
+[274.2s] it feedback and this really belies I
+[276.1s] think the most important feature of
+[277.6s] stitch and this idea that you can
+[279.0s] actually go through and edit it page by
+[281.5s] page which I think is by far it
+[282.9s] strongest feature because in a lot of
+[284.7s] places you kind of do one shot right you
+[286.3s] fire it off then everything comes here I
+[288.6s] can go step by step and say ooh I like
+[290.3s] that I don't like that and I can give it
+[292.2s] different feedbacks as I go through the
+[293.7s] whole thing and I can select the images
+[295.1s] that I want to the other little tip I'll
+[296.5s] give you as well it should never take
+[297.9s] longer than 2 minutes to create if it is
+[300.0s] usually something's gone wrong this is
+[301.5s] like 30 seconds so you'll be fine Now,
+[303.2s] as you can see, it's now generating
+[304.6s] three different versions, which means I
+[306.1s] can look at A, B, and C and make a
+[307.4s] judgment call what I want. The other
+[308.9s] thing that you need to understand with
+[309.9s] this as well is let's say that you look
+[311.3s] at this. I mean, look at this. This is
+[312.5s] great. Nano Banana, by the way, which is
+[314.2s] the strongest image generation model, is
+[315.9s] uniquely built into this anyway. So,
+[317.5s] anytime it generates an image, it has
+[319.2s] that capability just like anti-gravity
+[321.5s] does. Now, let's say that you look at
+[322.9s] these three, you think, this is really
+[323.9s] cool. You can pick the one that you want
+[325.4s] to. It's kind of followed. We can pick
+[326.6s] our styles. If we don't like it, we just
+[328.4s] backspace and say, "See you later, Ella
+[330.7s] Gator." So we can delete these guys
+[332.2s] which we've done. We've removed them.
+[333.3s] You can anything you don't like the look
+[334.5s] of is very easy. Let's say we don't like
+[336.1s] this. Let's control and remove. One
+[338.1s] thing you can do as well in stitch is
+[339.8s] you can click on edit and you can
+[341.4s] annotate or edit theme. This is actually
+[343.2s] really cool. So you see this theme stuff
+[344.6s] on the right hand side here guys. I can
+[346.0s] pick the color whatever I want to go
+[347.2s] through. Let's say I want to go for
+[348.2s] black or whatever it is. I can edit the
+[350.0s] corners. I can select fontage which is
+[351.6s] cool. Obviously you know fonts is really
+[352.9s] important. Monstrat is a great one. And
+[354.6s] we can apply the theme and essentially
+[355.9s] that will then update this as essential
+[358.2s] this kind of page for us. So you can
+[359.9s] essentially play around with this at any
+[361.0s] point. If you want to undo your
+[362.0s] deletions, you can just control and Z. I
+[364.0s] actually kind of think the first one was
+[365.4s] the best style, which is awesome. And of
+[367.0s] course, you can do a customization. So
+[368.6s] effectively, the first thing I recommend
+[370.1s] you do within Google Stitch is get
+[371.8s] something that represents your brand
+[373.3s] identity. We can use that later to build
+[375.6s] out and add additional pages. So say for
+[377.5s] example, we build this style here,
+[379.0s] right? And we think to ourselves, this
+[380.6s] is cool, but wouldn't it be wonderful if
+[382.6s] we wanted a fourth page? Well, it can do
+[384.2s] that based on the existing styles that
+[385.8s] we already have. Now the last thing you
+[387.3s] want to understand with this is the
+[388.6s] export. So I can click on export here
+[390.2s] and what I can do is come down. I can do
+[391.7s] AI studio which is the online version of
+[394.2s] anti-gravity or crucially I can do a
+[396.2s] dotzip which is really cool and I just
+[397.7s] click on export like so. When you click
+[399.2s] on that it downloads it to your computer
+[400.6s] and you can actually just upload that to
+[402.1s] anti-gravity. So you can see I've
+[403.4s] downloaded here stitch.zip. I just open
+[405.2s] that up. That's stitch which is great.
+[406.7s] And what I can do is come over here and
+[408.2s] open folder in anti-gravity. Come over
+[409.9s] to stitch. Just click on open. And then
+[411.6s] I've got the whole thing. And then what
+[412.7s] we can say to anti-gravity really simply
+[414.3s] is once it loads up is give it a
+[416.2s] command. So I might say, "Hey there,
+[417.9s] I've imported code for a three-page web
+[420.4s] app. I'd like you to codify this into an
+[422.5s] application and then open it up into a
+[424.4s] local host, please." And what this then
+[426.5s] means is that anti-gravity can take this
+[428.6s] beautiful visual layer because remember
+[430.6s] Google Stitch is what we call design
+[433.0s] first creation, right? Whereas
+[434.6s] anti-gravity is concerned about building
+[436.5s] you software that's scalable, that won't
+[438.3s] break, and can do various different
+[439.7s] things. And by combining the assets and
+[441.4s] strength of both of them, we can do many
+[443.2s] things. And this is just the very ABC.
+[445.2s] What I'm going to show you next is going
+[446.6s] to completely blow your mind with this
+[448.3s] stuff. And so now you understand the
+[449.7s] ABCs of Google Stitch and how epic it
+[452.1s] is. The next thing we need to do then is
+[453.6s] integrate it with anti-gravity. So you
+[455.7s] can literally give anti-gravity all of
+[458.3s] the design power that sits within Google
+[460.6s] Stitch. And one little thing to call out
+[462.4s] first of all by the way on the left hand
+[463.5s] side you might notice there's more
+[464.6s] sections than before when you export it.
+[467.0s] Basically one of the things that you
+[468.1s] want to make sure that you do is let me
+[469.3s] come back over and show you this. If I
+[470.6s] come over to Stitch, when you click on
+[472.5s] export, just make sure that you select
+[474.7s] like screens like command and select the
+[476.9s] three things that you want to and then
+[478.5s] export it and it'll do that for you
+[479.8s] straight away. Both the image and also
+[482.2s] the HTML to turn that into something
+[483.7s] real. One other little hack as well, if
+[485.4s] you click on share, for example, you can
+[487.1s] share this with your buddies, with your
+[488.3s] team, uh, to help build those designs
+[490.1s] and make it really cool. So, what's the
+[492.2s] first thing we need to do? Well, what we
+[493.6s] need to do is connect anti-gravity to
+[496.2s] Stitch. The way that we do this is v
+[497.7s] something called model context protocol
+[499.7s] or MCP. You can access this and all MCP
+[502.8s] is just a universal remote control. The
+[505.1s] idea being that it allows anti-gravity
+[507.4s] and stitch to talk with one another. So
+[509.2s] if you come up here for example, you
+[510.5s] click on these dots. We click on MCP
+[512.3s] servers. Click on manage MCP servers.
+[514.5s] And what you'll see for me now is
+[515.8s] Stitch. And I'm going to remove this and
+[517.4s] uninstall it with you so you get a great
+[519.0s] idea of how to do it also in a foolproof
+[520.9s] way. That means you don't have to
+[522.2s] understand any code at all. What we need
+[523.8s] to do first of all is get your API key
+[526.2s] for Stitch. So, let me go ahead and grab
+[527.8s] that. So, you want to come over to
+[529.2s] stitch.withgoogle.com/s
+[531.4s] settings, but I'll put all the links for
+[532.5s] you down below. And I'm going to do is
+[533.9s] come down and click on create a key.
+[536.0s] You're going to copy that key and just
+[537.5s] save it for me one second. And then the
+[539.1s] other thing you need is what's called
+[540.4s] this MCP config, which is basically just
+[542.9s] this right here. And all you're going to
+[544.2s] do is come down where it says your API
+[545.7s] key in. Just paste this, whatever the
+[547.6s] thing is. And then you're going to copy
+[549.3s] this. Then head back over to
+[550.9s] anti-gravity. And don't worry, I'll put
+[552.5s] all this down below again so you can
+[554.0s] just copy it and grab it. No problem.
+[555.4s] Now, as you can see in my MCP server
+[557.1s] now, I've got stitch with six really,
+[559.0s] really cool skills in it. Now, you won't
+[560.8s] see this because you haven't added it
+[561.9s] yet. If something's red, it just means
+[563.8s] that it can't connect. So, Fireflies for
+[565.5s] me shows as red, for example, because I
+[567.0s] rotated. In other words, I changed my
+[568.6s] API key. So, that gives you a great sort
+[570.3s] of idea of what's going on there. So,
+[571.7s] what we're going to do now is you're
+[572.8s] going to click on view raw config. And
+[574.6s] this is basically the code version of
+[576.4s] all that stuff. So, it's actually seven
+[578.0s] different connections. They're just all
+[579.2s] little MCP configs just like that. Now,
+[581.3s] here's a really cool thing you want to
+[582.1s] do is you want to come back over to the
+[583.1s] agent. Now, look, this agent is working
+[585.0s] on something, which is really cool,
+[586.2s] which means I can show you one of the
+[587.4s] coolest features of anti-gravity that I
+[589.0s] absolutely love. If you come over here
+[590.4s] to open agent manager at the top, let me
+[592.6s] just make sure that you can see it.
+[593.5s] Okay, cool. Open agent manager. Now, the
+[595.2s] cool thing is it doesn't matter what
+[596.4s] workspace you're in because this is
+[597.8s] talking to anti-gravity as a whole. So,
+[599.5s] what you want to come down here is do
+[600.6s] app and do MCP. And it's already pulled
+[603.0s] that up. And all you're going to say is,
+[604.6s] "Hey there, dude. I'd like you to add
+[606.2s] this to my MCP config, please." All
+[609.1s] right, cool. And then you're going to
+[610.2s] come down here and you're going to paste
+[611.3s] that in like that. And then click on go.
+[613.0s] And then this will add it to your MCP
+[615.3s] configuration, which now means that you
+[616.8s] can interact with Stitch via
+[618.8s] anti-gravity. And as you can see here,
+[620.7s] it said, "Hey, I'll help you do that. I
+[622.3s] can see that it already exists. There's
+[624.0s] already an existing password. So it'll
+[625.7s] just go ahead and update that for me and
+[627.0s] I'll work for you straight away." And
+[628.2s] now we can come back here and it says it
+[629.8s] is actually finished and complete. So
+[631.5s] let's drop and remove all these things
+[633.1s] here. And then we can actually look at
+[634.5s] the full application. So I'll just say,
+[636.1s] "Sounds awesome. Open it up for me in a
+[638.0s] local host, please." Loc host just means
+[640.1s] that obviously because it's not on the
+[641.3s] cloud with online or laptop it's just
+[643.8s] running on your computer which is
+[645.4s] awesome which means that we can just see
+[646.6s] it now in a browser like anything else.
+[648.6s] I always like to ask it to open it up
+[650.6s] because I just find that if you're just
+[652.1s] starting off it's very easy just to
+[653.2s] click and rock and roll. So this will
+[654.5s] give us a link it will open up and then
+[655.8s] we should be able to see this really
+[657.4s] cool application. And you can see now
+[658.7s] within local host we have this
+[660.7s] interactive thing. But here's a really
+[662.2s] cool thing. If you come back over to
+[663.4s] anti-gravity I can say hey I want it to
+[665.6s] be more of an app style. You can give it
+[667.0s] feedback and it can work on it
+[668.4s] simultaneously. And whilst it's doing
+[669.7s] that, we can actually do and build many
+[671.5s] other things. So for example, if I come
+[673.6s] back over now to open agent manager, we
+[675.5s] can now have different conversations
+[676.9s] with different parts of anti-gravity
+[679.0s] simultaneously. So for example, check
+[680.4s] this out. I can say something like, hey
+[682.2s] dude, using my stitch MCP, first thing I
+[684.2s] want you to do is grab for me every
+[685.7s] project that I've used within the last 7
+[687.9s] days, please. Something like that.
+[689.7s] Right? Send that off. And you can see
+[691.3s] how this is now going to connect to
+[693.3s] StitchMPP to bring everything down for
+[695.4s] us. And then we can start looking at the
+[696.8s] magic. Now check this out. It's using
+[698.3s] the MCP tool stitches list projects.
+[700.6s] It's basically gone down and final
+[702.0s] output. And look at this. It's got
+[703.4s] everything we've used in the last 7
+[704.5s] days. Glider plan selection. It's got
+[706.4s] this is really freaking cool. And now we
+[707.8s] got everything we want to. We can even
+[709.3s] click on thumbnails. We've got visible
+[711.0s] screens. It tells you everything that
+[712.3s] you need to know. And this is important
+[713.8s] because what this now means is that
+[715.6s] anti-gravity means that we can use these
+[717.8s] thing programmatically. We can actually
+[719.8s] do anything we want to to as many as we
+[721.6s] particularly want to. And we can see all
+[722.9s] the different changes here which is
+[724.0s] insane. And not only that, but if I
+[725.7s] click on something like view thumbnail,
+[727.0s] for instance, I can see exactly what I
+[728.6s] was creating for each of those Stitch
+[730.2s] projects. And now you've learned how to
+[731.4s] connect anti-gravity and stitch. The
+[733.2s] next thing I'm going to do is unlock one
+[734.4s] of its most powerful features, which is
+[736.2s] its autonomous looping ability. And what
+[738.6s] this basically means in layman's terms
+[740.8s] is that we can build this stitch as many
+[743.1s] websites or applications or ideas as we
+[745.4s] pretty much have. Maybe we like coffee,
+[747.0s] beautiful South African coffee, I don't
+[748.4s] know. We want to do four websites
+[749.5s] simultaneously. We can do that via
+[751.1s] anti-gravity. spin them up and even
+[753.4s] manage them within Sturge, which is code
+[755.4s] for pretty freaking crazy. So, let's
+[757.4s] head over to anti-gravity and I'll show
+[758.7s] you exactly how you do that. All right,
+[760.2s] so we come back over. We can see this
+[761.8s] has made some interesting updates for
+[763.4s] us. Let's check it out. And we got
+[765.2s] glider upgrade your voice and we got
+[766.5s] this beautiful app. I mean, look at
+[767.9s] this. This is crazy stuff. Marcus
+[770.3s] Sterling, verified CEO of Nexus
+[772.3s] Technologies, come down. I mean, this is
+[774.3s] awesome. This is all done, by the way,
+[775.6s] with freaking Stitch and anti-gravity.
+[777.6s] It's crazy. Continue to payment. We
+[779.1s] could obviously integrate Stripe. I've
+[780.7s] got so many videos on the channel and
+[782.4s] obviously a lot more in the community
+[783.9s] showing you some of these specifics
+[785.0s] which is cool. But the idea is now we
+[786.6s] built a app with this. So then to
+[788.5s] actually create this autonomous looping
+[790.3s] function we need to get the stitch
+[791.7s] skills. So you're going to head over to
+[792.9s] this GitHub repo. Again I'll put links
+[794.5s] down below and all you're going to do is
+[795.8s] come down to code and just click on
+[797.7s] copy. Then head straight back over to
+[799.1s] anti-gravity and over here we're going
+[800.6s] to say hey there dude I'd like you to
+[802.6s] install these skills into this
+[804.7s] repository for me for stitch. All right.
+[807.0s] And then come down and paste that repo
+[808.8s] in. And then what anti-gravity will do
+[810.9s] is go over to that repository. Repo just
+[813.2s] being a fancy word for place we put
+[815.1s] files and but it's going to bring all
+[816.9s] this stuff and throw it into
+[818.6s] anti-gravity for us. Then we have those
+[821.6s] six beautiful skills. So think about it
+[823.4s] like this. The MCP connection just
+[825.8s] connects them together, right? We're now
+[827.3s] we can talk to one another. We can
+[829.2s] communicate with each other. What the
+[831.1s] skills do is give it capabilities. So
+[833.9s] one for example is you know the ability
+[836.0s] to create these looping websites where
+[837.6s] it can just keep keep on creating and
+[839.1s] creating and creating and it does this
+[840.9s] by giving it some very very specific
+[842.4s] instructions which is really freaking
+[843.8s] cool. And the skills generally speaking
+[845.4s] are really helpful because what we
+[847.0s] really do is we find out the stuff that
+[849.1s] works and then we codify it. We provide
+[852.1s] code that we know works and is reliable.
+[854.0s] I would say that it just makes it less
+[855.8s] variable. So you know you're going to
+[857.3s] get wonderful great outputs because we
+[859.3s] worked and built these skills. And the
+[860.6s] great news for you is that they're all
+[861.7s] there. And actually, you can probably
+[862.6s] see the left hand side now that we've
+[864.1s] got this glider customization stepper.
+[865.9s] All the skills have been added, which is
+[867.4s] fantastic. And they've put them right
+[868.8s] there. And you can even see it explains
+[870.6s] all the skills we've got. And under this
+[872.0s] glider customization stepper, agent
+[873.7s] skills, design, MD, rack components,
+[875.4s] blah blah blah. So, what we're really
+[876.9s] interested in is the stitch loop. So,
+[878.3s] let's give it a prompt. And let's do a
+[879.8s] brand new window just to avoid contact
+[881.8s] being, say, you have, for example, now a
+[883.6s] million tokens. The first half of it,
+[885.7s] amazing. you and I fresh and bushy eyed
+[887.4s] at 9:00 a.m. The second half it's 11:00
+[889.4s] p.m. We've not eaten in weeks. We're
+[890.8s] starving. So, we want to change it so
+[892.8s] you get good output. So, dude, what I
+[894.7s] would like you to do is use the Stitch
+[896.2s] MCP and the Stitch Loop skill that you
+[898.6s] have access to. And I'd like you to
+[899.9s] build for me two separate projects in
+[902.3s] Stitch. One is going to be for the sale
+[904.2s] of let's say beautiful South African
+[907.1s] coffee and the second is going to be for
+[909.6s] Heath Herring jackets. I want you to use
+[911.6s] the exact same style that's present
+[913.4s] within the glido webpage design. And
+[916.1s] let's make both of them three pages. It
+[918.0s] should be mobile app homepage. It should
+[919.9s] be pick options. And then the third one
+[921.8s] should be a checkout. Awesome.
+[923.8s] Fantastic. And obviously we can do a
+[925.3s] gentic mode if you want to with GLO. I
+[927.0s] could say, "Hey Jack, do me a favor.
+[929.2s] Could you just improve this prompt a
+[930.9s] little bit? Just make it a little bit
+[931.8s] more specific. Include any tools that
+[933.1s] you think might be relevant. What's
+[934.2s] important is that it really focuses in
+[936.1s] on replicating that style." Cool. And
+[938.2s] then glider with a gentic mode can just
+[939.7s] change this. Kind of make sure it's a
+[941.3s] really decent prompt and we'll crush it.
+[942.7s] And we even got all the specific stuff
+[943.8s] which is awesome. And what's really cool
+[945.3s] with this guys is you can see how it's
+[947.0s] adding a MCP store. Create project.
+[949.0s] Create project. Create a screen from
+[950.6s] text and it's going down and create the
+[952.1s] different pages for the complete
+[953.4s] different designs that we gave it. And
+[955.0s] bear in mind anti-gravity can in the
+[956.6s] background where you're drinking your
+[958.0s] coffee, spending time with your kids,
+[959.4s] hitting the gym, doing that incline
+[961.1s] bench press, whatever you want to do,
+[962.4s] which is what makes this so spectacular.
+[964.3s] And it's using design assets that you've
+[966.0s] got. But then it gets really even cooler
+[967.6s] than that because if we actually head
+[969.2s] back over to Stitch and I'm on the
+[970.6s] homepage, you can see that it's building
+[972.4s] all the stuff for us there. And what's
+[974.2s] even cooler than that is that we're not
+[975.7s] paying for any credits with this. Like
+[977.2s] it's actually being done now
+[978.5s] specifically within Stitch, which means
+[980.7s] we're leveraging these models at no cost
+[982.7s] to yourself. And look at this, guys.
+[985.1s] Look at the quality of this Heath
+[987.0s] Herring Premier Heritage Jacket. It's
+[989.0s] all these images by the way. Like how
+[991.1s] insane is Nana Banana? Because we could
+[992.7s] have even specified this and give it
+[994.2s] specifics. I go in more depth than that
+[996.2s] on my design master classes and stuff,
+[997.8s] but you can get the idea. Now, it is
+[999.4s] absolutely gorgeous and it's captured to
+[1001.3s] a tea. The glido brand guideline style.
+[1003.8s] I come down, I've got another, again,
+[1005.1s] it's showing me different options. It is
+[1006.7s] literally outrageous. And I'm coming
+[1008.3s] over to my coffee ones. This is premium
+[1009.9s] South African coffee, which is cool.
+[1011.9s] Very, very decent. I'm kind of comparing
+[1013.4s] the coffee a little bit from South
+[1014.8s] Africa to Dubai to see like my kind of
+[1016.6s] preference. Let's have a look at this.
+[1017.8s] This is ridiculous. That is really
+[1019.6s] gorgeous. Different options there.
+[1020.6s] Again, like VLR guys, think about
+[1022.8s] typography, style, everything that we
+[1025.0s] want to want our coffee collection. This
+[1027.0s] is freaking gorgeous, guys. This is
+[1028.9s] actually insane. So, I like the look of
+[1031.3s] the coffee one, right? So, why don't we
+[1033.2s] take this coffee? Why don't we then
+[1034.6s] embed this into an actual app that we
+[1036.8s] could probably just post online and let
+[1038.2s] other people use and and buy our stuff
+[1039.8s] basically. So, what we're going to do is
+[1041.2s] we're going to swing back over to
+[1042.2s] anti-gravity. And within anti-gravity,
+[1044.0s] I'm going to give it the following
+[1044.8s] instruction, which is, "Hey there, dude.
+[1046.3s] I love the design that you built for the
+[1048.2s] coffee website. What I'd love you to do
+[1049.6s] is to delete all the files on the left
+[1051.4s] that aren't to do with the skills and
+[1053.4s] I'd like you to turn those into an app.
+[1055.3s] And when you've done that, I want you to
+[1056.7s] create a GitHub repo and push it to that
+[1059.3s] repo. Again, I want it to be a mobile
+[1061.8s] app using those brand guidelines that I
+[1063.8s] can click through and go through step by
+[1065.4s] step as you've exactly as you've created
+[1067.2s] it within Stitch. Sweet. So, we send
+[1069.2s] that one off and then what we're going
+[1070.6s] to do, guys, is give it that prompt. And
+[1071.9s] what we need to do is connect it to
+[1073.2s] GitHub, which if you're not familiar,
+[1074.5s] like I say, is just a place where we
+[1075.8s] store it. Wonderful. So now it's
+[1077.4s] actually completed and done that. The
+[1079.1s] next thing that we need to do then is
+[1080.3s] actually just make sure my design's
+[1081.5s] great and then we can publish it. So I'm
+[1083.0s] going to say, "Hey dude, sounds ace.
+[1085.0s] Just open this for me on a local host so
+[1086.9s] I can check it out." Sweet. And then
+[1089.3s] what I'm going to do, guys, is head over
+[1090.4s] to GitHub. Very, very simply. If you
+[1092.0s] haven't got an account, completely free
+[1093.2s] to do. Just a place where we throw files
+[1095.2s] so we can connect things. Come on left
+[1096.8s] hand side to new and let's call this one
+[1098.7s] something like coffee with a th00and
+[1100.8s] ease. Description can be coffee. Again,
+[1102.7s] it doesn't really matter. We're not
+[1103.8s] doing anything crazy. Click on create
+[1105.4s] repo. And increasingly what we're going
+[1106.6s] to do here, guys, is grab this code.
+[1108.7s] Come back over to anti-gravity. And then
+[1110.6s] what we're going to say is awesome.
+[1112.2s] Publish it to this GitHub repo for me,
+[1114.2s] please. All right. And then we hit
+[1115.9s] enter. And what this will do is publish
+[1117.6s] it. And then we can make it private,
+[1119.4s] which means that no one else can add any
+[1121.2s] amendments to it, which I'll show you
+[1122.5s] very briefly. So to do that, you just
+[1124.4s] come into settings and then all you're
+[1125.7s] going to do is scroll down and then
+[1127.4s] you're going to see change visibility.
+[1128.8s] Click on this and change it to private
+[1130.2s] if it's private. And then only you and
+[1132.3s] your specific connection can do that.
+[1133.7s] And so now we've created this beautiful
+[1135.2s] application. The last thing we want to
+[1136.7s] do is then connect it to what we call
+[1139.1s] versel, which means that the world can
+[1141.0s] see your entire app and then any change
+[1143.2s] that you ever make to this in
+[1144.6s] anti-gravity will be immediately
+[1146.4s] reflected in your app. So you want to
+[1147.8s] change your prices, you want to add new
+[1149.2s] products, we can just chat now to our
+[1151.4s] app and our website and it will work for
+[1152.8s] us straight away. So to do this, we're
+[1154.2s] going to head over to a website called
+[1155.5s] versel.com.
+[1157.0s] Looks new, completely normal. Let me
+[1158.8s] introduce you to the future of AI,
+[1161.1s] right? So click on add new. And all you
+[1163.0s] can do is add project. Now this you
+[1164.7s] connect to GitHub which is really cool
+[1166.6s] and you'll see the project the basically
+[1168.2s] the project will just appear for you
+[1169.6s] there. You click on import real quick
+[1171.2s] and it will auto decide the application
+[1173.8s] preset and you click on deploy down
+[1175.8s] below. But before we do that let's just
+[1177.5s] double check that all the files are
+[1178.7s] there. So we come back over to
+[1180.0s] anti-gravity. You can see it's now done
+[1181.8s] and it's uploaded which is great. So
+[1183.8s] let's come back over and then click on
+[1185.6s] deploy which would be fantastic. And
+[1187.4s] then what this means is that we'll have
+[1188.8s] an app literally within seconds. Vel is
+[1191.6s] a reflection of GitHub. So whatever
+[1194.2s] exists in GitHub will be the cell. And
+[1196.4s] the cool thing is we update GitHub via
+[1198.3s] anti-gravity, which is cool. So this is
+[1199.8s] going to deploy. Other cool thing you
+[1201.6s] can do is pretty much do anything you
+[1203.2s] want to, right? In terms of So this is
+[1205.0s] really cool. So you see how it's got a
+[1206.2s] 404 not found. Amazing. So what you want
+[1208.4s] to do is click on rightclick, click on
+[1210.2s] inspect, and you can see this little red
+[1212.2s] X. What we're doing now is looking at
+[1213.5s] the code of the website. So if it tries
+[1215.4s] to load something and is like a failure,
+[1217.4s] we can actually always see what that is.
+[1219.1s] So, if I click on this thing here, you
+[1220.4s] can see failed to load with server 401.
+[1222.6s] Amazing. So, what you're going to do is
+[1223.9s] copy this like so. You're going to come
+[1225.4s] back over to anti-gravity and then
+[1226.8s] you're going to say, "Hey there, dude.
+[1228.2s] Sounds ace. This has failed to load on
+[1230.8s] the cell. Please make sure that the code
+[1232.4s] is appropriate and ready to be hosted
+[1233.8s] online and fix this error, please." And
+[1235.9s] then uh reupload it to GitHub. Okay.
+[1238.1s] Going to come down, paste that, which is
+[1239.5s] sweet. Then hit send. Typically
+[1241.2s] speaking, it's always best practice to
+[1242.7s] say, "Hey, I'm going to host this on
+[1244.0s] Bell or whatever." Just make sure the
+[1245.5s] code's okay. But often times you're
+[1247.2s] always going to run into something not
+[1249.2s] working because this is code and these
+[1250.9s] models what we call probabilistic not
+[1253.1s] deterministic. In other words, if you
+[1254.6s] ask the same question 100 times, you're
+[1256.3s] going to get a 100 different answers,
+[1257.6s] right? Cuz it's next token prediction.
+[1259.4s] Whereas like things that are more
+[1260.7s] deterministic is if it's blue, go left.
+[1262.9s] If it's red, go right. So we do this. We
+[1265.0s] can help these AIs out with these
+[1266.4s] things. And this is all just to say that
+[1268.0s] if it doesn't work, that's completely
+[1270.0s] normal. And this is exactly how you
+[1271.4s] troubleshoot it. Typically speaking,
+[1272.7s] what's great is that you can kind of
+[1273.8s] just like screenshot it. And you can
+[1275.4s] see, look at this. The issue is that Vel
+[1277.3s] is looking for an index.html file by
+[1279.4s] default. Let me just change this. Okay,
+[1281.1s] really freaking simple. You actually
+[1282.9s] don't really need to know all the wiring
+[1284.5s] and the plumbing. You just need to know
+[1285.8s] that it works. So, now we've done that,
+[1287.4s] which is awesome. I'm going to accept
+[1288.5s] these things and we can go back now and
+[1289.8s] check on the website, which would be
+[1291.0s] wonderful. And by the way, if you like
+[1292.5s] this kind of content and you'd be sad if
+[1294.6s] you didn't see any, I'd encourage you to
+[1296.2s] hit subscribe down below. It does help
+[1298.1s] out the channel a lot, but also means
+[1299.3s] that when I post stuff, especially hit
+[1301.0s] the notification bell, you'll get more
+[1302.5s] videos like this popping up in your feed
+[1303.8s] so I can help you out with this stuff if
+[1305.6s] you find it very cool. So, we're going
+[1307.2s] to accept this stuff down here down
+[1308.4s] below. Click all the accept all and then
+[1309.9s] we're going to be ready to rock and
+[1310.7s] roll. And just like that, one change and
+[1312.8s] it's done. No more4 error. Let's go
+[1314.7s] check it out. It's going to come over
+[1315.7s] here. And if I just duplicate this page,
+[1317.6s] let's see what magic we see. And then
+[1319.5s] let's refresh it at the top. And there
+[1320.8s] we go. Premium South African coffee. We
+[1322.3s] got different things here. We can browse
+[1323.6s] a collection. And now you got a
+[1324.6s] beautiful app powered by Stitch and
+[1326.6s] anti-gravity. Knowing how to connect
+[1328.3s] Stitch and anti-gravity is one thing,
+[1330.2s] but if you don't know some of the most
+[1331.7s] powerful design hacks in anti-gravity,
+[1334.4s] you are leaving so much value on the
+[1336.4s] table. And we can learn that by watching
+[1338.4s] this video right
